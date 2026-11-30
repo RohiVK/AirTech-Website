@@ -214,8 +214,8 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/*  Recognition & Awards Showcase Image Carousel  */}
-      <div className="about-awards-gallery mt-5 pt-4 border-top" data-aos="fade-up">
+      {/*  Recognition & Awards Showcase Image Carousel (Hidden temporarily)  */}
+      <div className="about-awards-gallery mt-5 pt-4 border-top d-none" id="awards-section" aria-hidden="true" data-aos="fade-up">
         <div className="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 position-relative" style={{"zIndex":"1"}}>
           <div>
             <div className="text-uppercase fw-bold small text-success mb-1" style={{"letterSpacing":"0.1em"}}>Recognitions &
@@ -1163,6 +1163,17 @@ export default function HomePage() {
           </div>
         </div>
 
+        {/* Share Experience Callout */}
+        <div className="text-center mt-4 pt-2" data-aos="fade-up">
+          <div className="d-inline-flex flex-wrap align-items-center justify-content-center gap-2 px-4 py-2 rounded-pill bg-white border shadow-sm small text-secondary">
+            <span>Want to share your experience with AirTech?</span>
+            <a href="mailto:airtech.admin@gmail.com?subject=Client%20Experience%20%2F%20Testimonial" className="text-success fw-bold text-decoration-none">
+              Email us at airtech.admin@gmail.com
+            </a>
+            <span className="text-muted">(Subject: Client Experience / Testimonial)</span>
+          </div>
+        </div>
+
       </div>
 
     </div>
@@ -1557,6 +1568,7 @@ export default function HomePage() {
               <div>
                 <div className="small fw-bold text-secondary text-uppercase">Primary Chennai Operations</div>
                 <div className="fw-bold text-dark"><a href="https://www.google.com/maps/place/AirTech+Hitachi/@13.0480192,80.1752344,862m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a52613683e8acc3:0xcd4bef41d8e051ac!8m2!3d13.0480192!4d80.1778093!16s%2Fg%2F1tdg1m__" target="_blank" rel="noopener noreferrer" className="text-dark text-decoration-none">17A, 2nd Street, Muralikrishna Nagar, Valasaravakkam, Chennai 600087</a></div>
+                <div className="mt-1"><a href="https://www.google.com/maps/place/AirTech+Hitachi/@13.0480192,80.1752344,862m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a52613683e8acc3:0xcd4bef41d8e051ac!8m2!3d13.0480192!4d80.1778093!16s%2Fg%2F1tdg1m__" target="_blank" rel="noopener noreferrer" className="small text-success fw-semibold text-decoration-none">View on Google Maps ↗</a></div>
               </div>
             </div>
           </div>
