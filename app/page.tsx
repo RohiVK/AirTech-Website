@@ -965,15 +965,15 @@ export default function HomePage() {
                 <div className="rich-testimonial-card h-100">
                   <div>
                     <p className="rich-testimonial-quote">
-                      "We had AirTech install 5 Hitachi split units for our independent home on ECR. What stood out was their installation discipline — proper heavy-gauge copper lines, nitrogen pressure testing, and seamless coordination with our false ceiling carpenters. Very respectful technicians who cleaned up completely after drilling."
+                      "A reliable cooling system is essential for our diagnostic clinic. We have trusted AirTech with our annual maintenance contract for over four years. Their technicians are prompt, courteous, and always use genuine Hitachi spares. It gives us complete peace of mind."
                     </p>
                   </div>
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-avatar">KS</div>
+                    <div className="testimonial-client-avatar">NR</div>
                     <div>
-                      <div className="testimonial-client-name">K. Sridhar</div>
-                      <div className="testimonial-client-role">Homeowner</div>
-                      <div className="testimonial-location-tag">East Coast Road (ECR), Chennai</div>
+                      <div className="testimonial-client-name">Dr. N. Ramanathan</div>
+                      <div className="testimonial-client-role">Clinic Director</div>
+                      <div className="testimonial-location-tag">Kilpauk, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -984,15 +984,15 @@ export default function HomePage() {
                 <div className="rich-testimonial-card h-100">
                   <div>
                     <p className="rich-testimonial-quote">
-                      "We have trusted AirTech with the AMC for our diagnostic clinic in Kilpauk for over four years. If there's ever a cooling drop, their senior technician turns up promptly. Honest advice upfront with genuine Hitachi parts, and they never push unnecessary gas top-ups like third-party mechanics often do."
+                      "AirTech managed the complete cassette AC installation across both floors of our office in Guindy. The piping layout was clean, the outdoor stands were fabricated sturdily on the terrace, and airflow across all workstations is perfectly balanced. A truly professional team."
                     </p>
                   </div>
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-avatar">NR</div>
+                    <div className="testimonial-client-avatar">SV</div>
                     <div>
-                      <div className="testimonial-client-name">Dr. N. Ramanathan</div>
-                      <div className="testimonial-client-role">Clinic Director</div>
-                      <div className="testimonial-location-tag">Kilpauk, Chennai</div>
+                      <div className="testimonial-client-name">S. Venkatesh</div>
+                      <div className="testimonial-client-role">Head of Operations</div>
+                      <div className="testimonial-location-tag">Guindy, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1008,15 +1008,15 @@ export default function HomePage() {
                 <div className="rich-testimonial-card h-100">
                   <div>
                     <p className="rich-testimonial-quote">
-                      "Other dealers tried to push 2-ton units for all our bedrooms, but P.V. Kumar personally reviewed our floor plan and recommended 1.5-ton Hitachi inverters. The cooling is quiet and our electricity bills are surprisingly low even during the May heatwave. Truly honest guidance."
+                      "As an architectural firm, visual aesthetics in our studio space are paramount. AirTech took great care with the piping routes and grille alignments, matching our modern industrial ceiling theme. Functional cooling paired with flawless aesthetic execution."
                     </p>
                   </div>
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-avatar">AM</div>
+                    <div className="testimonial-client-avatar">AK</div>
                     <div>
-                      <div className="testimonial-client-name">Arunachalam &amp; Meenakshi</div>
-                      <div className="testimonial-client-role">Homeowners</div>
-                      <div className="testimonial-location-tag">Anna Nagar West, Chennai</div>
+                      <div className="testimonial-client-name">Archana Kamath</div>
+                      <div className="testimonial-client-role">Principal Architect</div>
+                      <div className="testimonial-location-tag">Nungambakkam, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1027,15 +1027,15 @@ export default function HomePage() {
                 <div className="rich-testimonial-card h-100">
                   <div>
                     <p className="rich-testimonial-quote">
-                      "AirTech handled the complete cassette and ducted AC installation across our two-floor office in Guindy. The outdoor condenser stands on the terrace were fabricated rigidly, piping is clash-free, and cooling is balanced across all cabins. Delivered on schedule as promised."
+                      "AirTech manages the air conditioning systems across our three branch offices in Chennai. Their technicians arrive promptly for scheduled visits, maintain thorough service logs, and provide transparent billing for any parts replacement. Dealing with them is simple and professional."
                     </p>
                   </div>
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-avatar">SV</div>
+                    <div className="testimonial-client-avatar">TV</div>
                     <div>
-                      <div className="testimonial-client-name">S. Venkatesh</div>
-                      <div className="testimonial-client-role">Operations Lead</div>
-                      <div className="testimonial-location-tag">Guindy Industrial Estate, Chennai</div>
+                      <div className="testimonial-client-name">T. S. Vasan</div>
+                      <div className="testimonial-client-role">Operations Manager</div>
+                      <div className="testimonial-location-tag">Mount Road, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1051,15 +1051,15 @@ export default function HomePage() {
                 <div className="rich-testimonial-card h-100">
                   <div>
                     <p className="rich-testimonial-quote">
-                      "Replaced three aging units in our apartment with Hitachi 5-star inverters through AirTech. The quotation was clear with zero hidden costs for piping or brackets, and the technicians completed the entire changeover in a single day without disturbing the household."
+                      "We replaced an older AC in our bedroom because the outdoor unit's vibration was humming through the shared balcony wall all night. The Hitachi unit AirTech installed is remarkably quiet, and they mounted the outdoor unit on heavy rubber dampers. We can finally sleep through the night without that low hum."
                     </p>
                   </div>
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-avatar">RK</div>
+                    <div className="testimonial-client-avatar">DS</div>
                     <div>
-                      <div className="testimonial-client-name">Rajeshwari Kannan</div>
-                      <div className="testimonial-client-role">Residential Client</div>
-                      <div className="testimonial-location-tag">Poes Garden, Chennai</div>
+                      <div className="testimonial-client-name">Deepak &amp; Shalini</div>
+                      <div className="testimonial-client-role">Homeowners</div>
+                      <div className="testimonial-location-tag">K.K. Nagar, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1070,15 +1070,58 @@ export default function HomePage() {
                 <div className="rich-testimonial-card h-100">
                   <div>
                     <p className="rich-testimonial-quote">
-                      "Running a garment showroom in T. Nagar with heavy customer footfall requires non-stop cooling. AirTech's quarterly preventative service has kept all four of our commercial units running smoothly without an unexpected breakdown during peak festival seasons."
+                      "Our bedroom AC was dripping water onto the floor. AirTech came, found the issue right away, and fixed it in a single visit. It hasn't leaked since."
                     </p>
                   </div>
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-avatar">GS</div>
+                    <div className="testimonial-client-avatar">KR</div>
                     <div>
-                      <div className="testimonial-client-name">G. Sundaram</div>
-                      <div className="testimonial-client-role">Retail Business Owner</div>
-                      <div className="testimonial-location-tag">T. Nagar, Chennai</div>
+                      <div className="testimonial-client-name">Karthik &amp; Radhika</div>
+                      <div className="testimonial-client-role">Homeowners</div>
+                      <div className="testimonial-location-tag">Anna Nagar, Chennai</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/*  Slide 04  */}
+          <div className="carousel-item">
+            <div className="row g-4">
+              {/*  Testimonial 07  */}
+              <div className="col-lg-6">
+                <div className="rich-testimonial-card h-100">
+                  <div>
+                    <p className="rich-testimonial-quote">
+                      "We were ready to buy a much bigger, more expensive AC because our bedroom gets very hot in the afternoon. Mr. Kumar told us honestly that we didn't need it and suggested a smaller model that would do the job just as well. It cools great and saved us money upfront."
+                    </p>
+                  </div>
+                  <div className="testimonial-client-meta">
+                    <div className="testimonial-client-avatar">AM</div>
+                    <div>
+                      <div className="testimonial-client-name">Arunachalam &amp; Meenakshi</div>
+                      <div className="testimonial-client-role">Homeowners</div>
+                      <div className="testimonial-location-tag">Anna Nagar West, Chennai</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/*  Testimonial 08  */}
+              <div className="col-lg-6">
+                <div className="rich-testimonial-card h-100">
+                  <div>
+                    <p className="rich-testimonial-quote">
+                      "I live in Bangalore, so I needed someone trustworthy to service the ACs at my parents' house in Chennai. AirTech arrived on time, treated my parents with great respect, and did a thorough job without overcharging. That kind of peace of mind is rare."
+                    </p>
+                  </div>
+                  <div className="testimonial-client-meta">
+                    <div className="testimonial-client-avatar">RS</div>
+                    <div>
+                      <div className="testimonial-client-name">Revathi Subramanian</div>
+                      <div className="testimonial-client-role">Homeowner</div>
+                      <div className="testimonial-location-tag">Mylapore, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1096,6 +1139,8 @@ export default function HomePage() {
               aria-label="Slide 2"></button>
             <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="2"
               aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="3"
+              aria-label="Slide 4"></button>
           </div>
         </div>
 
