@@ -720,7 +720,7 @@ a {
   overflow: hidden;
   border-radius: 20px;
   cursor: pointer;
-  background-color: var(--airtech-charcoal);
+  background-color: transparent;
   user-select: none;
   -webkit-user-select: none;
   min-height: 460px;

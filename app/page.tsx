@@ -489,9 +489,6 @@ export default function HomePage() {
           <div className="interactive-photo-frame border shadow-sm">
             <img src="/assets/images/residential-ac.jpg"
               alt="Modern Chennai Living Room with Silent Inverter Air Conditioning" className="interactive-photo-img" />
-            <div className="photo-caption-strip">
-              <span className="photo-caption-title">Architectural Concealed Cooling</span>
-            </div>
           </div>
         </div>
 
@@ -688,9 +685,6 @@ export default function HomePage() {
           <div className="interactive-photo-frame border border-white border-opacity-25 shadow-lg">
             <img src="/assets/images/commercial-hvac.jpg"
               alt="AirTech Commercial HVAC Rooftop and Central Plant Installation" className="interactive-photo-img" />
-            <div className="photo-caption-strip">
-              <span className="photo-caption-title">Central VRF Plants & BMS Integration</span>
-            </div>
           </div>
         </div>
       </div>
