@@ -691,7 +691,7 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="col-lg-6 d-none d-lg-block" data-aos="fade-left">
+        <div className="col-12 col-lg-6 mt-4 mt-lg-0" data-aos="fade-left">
           <div className="interactive-photo-frame border border-white border-opacity-25 shadow-lg">
             <img src="/assets/images/commercial-hvac.jpg"
               alt="AirTech Commercial HVAC Rooftop and Central Plant Installation" className="interactive-photo-img" />
@@ -1130,12 +1130,12 @@ export default function HomePage() {
             <div className="col-md-7">
               <div className="d-flex align-items-center justify-content-center justify-content-md-start gap-2 mb-1">
                 <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="text-success flex-shrink-0">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
                 </svg>
-                <span className="fw-bold text-dark fs-6">Want to share your experience with AirTech?</span>
+                <span className="fw-bold text-dark fs-6">Share Your Experience</span>
               </div>
               <p className="text-secondary small mb-0">
-                We value our clients’ genuine feedback. Share your project experience or service review directly with our leadership team.
+                Worked with AirTech? Send your project review or feedback directly to our team.
               </p>
             </div>
             <div className="col-md-5 text-center text-md-end">
@@ -1147,9 +1147,9 @@ export default function HomePage() {
                 <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
-                <span>Email us at airtech.admin@gmail.com</span>
+                <span>Email Us at airtech.admin@gmail.com</span>
               </a>
-              <div className="text-muted mt-1" style={{ fontSize: '0.75rem' }}>(Subject: Client Experience / Testimonial)</div>
+              <div className="text-muted mt-1" style={{ fontSize: '0.74rem' }}>Subject: Client Experience / Testimonial</div>
             </div>
           </div>
         </div>
