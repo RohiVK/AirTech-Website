@@ -1442,9 +1442,6 @@ a {
 }
 
 .testimonial-client-meta {
-  display: flex;
-  align-items: center;
-  gap: 14px;
   border-top: 1px solid var(--airtech-border);
   padding-top: 18px;
   margin-top: auto;
