@@ -41,7 +41,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -53,7 +53,7 @@ export default function RootLayout({
         <link rel="stylesheet" href="/css/aos.css" />
         <link rel="stylesheet" href="/css/style.css?v=29" />
       </head>
-      <body>
+      <body suppressHydrationWarning>
         {/* Preloader */}
         <div className="site-preloader" id="sitePreloader">
           <div className="preloader-content-wrap">

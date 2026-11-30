@@ -1610,8 +1610,8 @@ export default function HomePage() {
                 <div className="col-sm-6">
                   <label htmlFor="serviceRequired" className="form-label small fw-bold">Service Required <span
                       className="text-danger">*</span></label>
-                  <select className="form-select" id="serviceRequired" required>
-                    <option value="" disabled selected>Select cooling service...</option>
+                  <select className="form-select" id="serviceRequired" required defaultValue="">
+                    <option value="" disabled>Select cooling service...</option>
                     <option value="Residential Split / Inverter AC">Residential Split / Inverter AC</option>
                     <option value="Residential Villa Multi-Split / Concealed">Residential Villa Multi-Split / Concealed
                     </option>
