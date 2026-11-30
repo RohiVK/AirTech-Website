@@ -1521,7 +1521,6 @@ export default function HomePage() {
                   <span className="text-muted">/</span>
                   <a href="tel:+919841253976" className="text-dark">+91 98412 53976</a>
                 </div>
-                <div className="small text-muted mt-1">Direct lines to Technical Sales Desk</div>
               </div>
             </div>
 
@@ -1535,7 +1534,6 @@ export default function HomePage() {
               <div>
                 <div className="small fw-bold text-secondary text-uppercase">Direct WhatsApp Chat</div>
                 <div className="fw-bold"><a href="https://wa.me/919841806967" target="_blank" rel="noopener" className="text-dark">+91 98418 06967</a></div>
-                <div className="small text-muted">Instant estimates, floor plans & site photos</div>
               </div>
             </div>
 
@@ -1550,7 +1548,6 @@ export default function HomePage() {
                 <div className="small fw-bold text-secondary text-uppercase">Written Enquiries</div>
                 <div className="fw-bold"><a href="mailto:airtech.admin@gmail.com"
                     className="text-dark">airtech.admin@gmail.com</a></div>
-                <div className="small text-muted">Drawings, BOQs & Formal RFPs</div>
               </div>
             </div>
 
@@ -1565,8 +1562,7 @@ export default function HomePage() {
               </div>
               <div>
                 <div className="small fw-bold text-secondary text-uppercase">Primary Chennai Operations</div>
-                <div className="fw-bold text-dark">17A, 2nd Street, Muralikrishna Nagar, Valasaravakkam, Chennai 600087</div>
-                <div className="small text-muted"><a href="https://www.google.com/maps/place/AirTech+Hitachi/@13.0480192,80.1752344,862m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a52613683e8acc3:0xcd4bef41d8e051ac!8m2!3d13.0480192!4d80.1778093!16s%2Fg%2F1tdg1m__" target="_blank" rel="noopener noreferrer" className="text-teal text-decoration-underline fw-semibold">View on Google Maps →</a></div>
+                <div className="fw-bold text-dark"><a href="https://www.google.com/maps/place/AirTech+Hitachi/@13.0480192,80.1752344,862m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3a52613683e8acc3:0xcd4bef41d8e051ac!8m2!3d13.0480192!4d80.1778093!16s%2Fg%2F1tdg1m__" target="_blank" rel="noopener noreferrer" className="text-dark text-decoration-none">17A, 2nd Street, Muralikrishna Nagar, Valasaravakkam, Chennai 600087</a></div>
               </div>
             </div>
           </div>
