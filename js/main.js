@@ -68,17 +68,39 @@ function initAirTech() {
     });
   }
 
-  // --- 03. Sticky Navbar Transition ---
+  // --- 03. Smart Auto-Hide / Reveal Navbar Transition ---
   const siteNavbar = document.getElementById('mainNavbar');
   const backToTopBtn = document.getElementById('backToTopBtn');
+  const navCollapse = document.getElementById('navbarContent');
+
+  let lastScrollTop = 0;
+  const delta = 6;
 
   const onScroll = () => {
     const scrollPos = window.pageYOffset || document.documentElement.scrollTop;
 
+    // Elevation styling past the top
     if (scrollPos > 30) {
       siteNavbar?.classList.add('navbar-scrolled');
     } else {
       siteNavbar?.classList.remove('navbar-scrolled');
+    }
+
+    // Scroll Down -> Hide navbar; Pull Up -> Show navbar
+    if (Math.abs(lastScrollTop - scrollPos) > delta) {
+      if (scrollPos <= 50) {
+        // At the very top: always visible
+        siteNavbar?.classList.remove('navbar-hidden');
+      } else if (scrollPos > lastScrollTop && scrollPos > 100) {
+        // Scrolling down: hide (unless mobile menu drawer is open)
+        if (!navCollapse || !navCollapse.classList.contains('show')) {
+          siteNavbar?.classList.add('navbar-hidden');
+        }
+      } else {
+        // Pulling up / scrolling up: immediately reveal
+        siteNavbar?.classList.remove('navbar-hidden');
+      }
+      lastScrollTop = scrollPos <= 0 ? 0 : scrollPos;
     }
 
     if (scrollPos > 400) {
@@ -169,6 +191,7 @@ function initAirTech() {
             top: targetPosition,
             behavior: 'smooth'
           });
+          siteNavbar?.classList.remove('navbar-hidden');
 
           if (this.classList.contains('nav-link')) {
             setActiveNav(this);
