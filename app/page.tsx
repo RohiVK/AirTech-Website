@@ -198,19 +198,12 @@ export default function HomePage() {
         <div className="row justify-content-center" data-aos="fade-up">
           <div className="col-lg-11 col-xl-10">
             <div className="proprietor-note-card">
-              <div className="proprietor-note-watermark" aria-hidden="true">
-                <svg width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
-                </svg>
-              </div>
-              <div className="d-flex align-items-center gap-2 mb-3">
-                <span className="proprietor-note-label mb-0">A Personal Note from the Founder</span>
-              </div>
+              <div className="proprietor-note-label">A Personal Note from the Proprietor</div>
               <p className="proprietor-note-text">
                 “When someone invites us to cool their home or workplace, that trust is personal to me. We began in 2003 with our tools and our word. Over twenty years later, as our installations keep growing across Tamil Nadu, that founding promise has never changed: treat every customer's home like our own, give honest engineering advice, and stand firmly behind every unit we install.”
               </p>
               <div className="proprietor-note-footer">
-                <div className="proprietor-note-sig">P.V. Kumar</div>
+                <div className="proprietor-note-author">P.V. Kumar</div>
                 <div className="proprietor-note-role">Founder &amp; Managing Proprietor</div>
               </div>
             </div>
