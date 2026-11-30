@@ -92,8 +92,8 @@ export default function HomePage() {
         {/*  Hero Visual Showcase (Hidden on Mobile view alone, no hover/title)  */}
         <div className="col-lg-5 d-none d-lg-block animate-hero-image">
           <div className="hero-img-box">
-            <img src="/assets/images/hero-hvac.jpg"
-              alt="AirTech Residential and Commercial Air Conditioning Showcase in Chennai" className="img-fluid" />
+            <img src="/assets/images/hero-landing.jpg"
+              alt="AirTech Hitachi Inverter Air Conditioning in Modern Living Room" className="img-fluid" />
           </div>
         </div>
 
