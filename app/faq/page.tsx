@@ -83,7 +83,7 @@ export default function FaqPage() {
           <div className="ac-airflow-drawer">
             <div className="ac-cool-breeze-glow" aria-hidden="true"></div>
             <div className="ac-airflow-content">
-              AirTech was founded in Chennai in <strong>2003</strong> as Airtech Services, and was renamed AirTech upon being appointed an <strong>Official Authorized Hitachi Dealer in 2004</strong>. Over the past two decades, we have been a key contributor to Tamil Nadu's HVAC development, completing over 10,000 installations across luxury villas, apartments, and commercial projects under the direct engineering leadership of our founder, P.V. Kumar.
+              AirTech was founded in Chennai in <strong>2003</strong> as Airtech Services, and officially partnered with <strong>Hitachi as an Authorized Dealer in 2004</strong>. Over the past two decades, we have been a key contributor to Tamil Nadu's HVAC development, completing over XXX installations across luxury villas, apartments, and commercial projects under the direct engineering leadership of our founder, P.V. Kumar.
             </div>
           </div>
         </div>

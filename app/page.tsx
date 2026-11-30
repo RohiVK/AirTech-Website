@@ -74,7 +74,7 @@ export default function HomePage() {
 
               <div className="col-sm-4 border-end-sm">
                 <div className="metric-number-display">
-                  <span data-counter="10000">0</span><span>+</span>
+                  <span>XXX</span><span>+</span>
                 </div>
                 <div className="metric-label-text">Units Installed</div>
               </div>
@@ -133,10 +133,10 @@ export default function HomePage() {
           <h2 className="display-6 fw-bold mb-4">Two Decades of Cooling Integrity and State-Wide Impact.</h2>
 
           <p className="mb-3">
-            Founded in <strong>2003</strong> as <strong>Airtech Services</strong>, the company began as a dedicated, service-first engineering venture determined to bring thermodynamic rigor, transparency, and responsive technical care to an underserved regional market.
+            Founded in <strong>2003</strong> as <strong>Airtech Services</strong>, the company started as a focused, service-first enterprise built on hands-on engineering, honest advice, and dependable after-sales care across Chennai.
           </p>
           <p className="mb-4">
-            In <strong>2004</strong>, the organization was rebranded as <strong>AirTech</strong> upon being appointed an <strong>Official Authorized Hitachi Dealer</strong>. From that pivotal milestone onward, AirTech expanded rapidly to become one of the most critical contributors to the development and modernization of Tamil Nadu’s cooling landscape—powering premier hospitals, higher education campuses, industrial facilities, and luxury residences with precision climate systems.
+            In <strong>2004</strong>, the firm was renamed <strong>AirTech</strong> and officially partnered with <strong>Hitachi as an Authorized Dealer</strong>. From that pivotal milestone onward, AirTech expanded to become a key contributor in modernizing Tamil Nadu's cooling landscape, engineering reliable climate systems for prominent hospitals, educational institutions, commercial facilities, and luxury residences.
           </p>
 
           <div className="row g-3 mb-4">
@@ -162,7 +162,7 @@ export default function HomePage() {
 
       </div>
 
-      {/*  The Man Behind AirTech — Full Executive Showcase  */}
+      {/*  The Man Behind AirTech: Executive Showcase  */}
       <div className="proprietor-full-showcase mt-5 pt-5 border-top" id="proprietor" data-aos="fade-up">
         <div className="row align-items-center g-5">
 
@@ -172,10 +172,10 @@ export default function HomePage() {
             <h2 className="display-6 fw-bold mb-0">The Man Behind AirTech</h2>
           </div>
 
-          {/*  Proprietor Portrait Column (Comes below heading on mobile, left on desktop)  */}
+          {/*  Proprietor Portrait Column  */}
           <div className="col-lg-5" data-aos="fade-right">
             <div className="proprietor-portrait-frame">
-              <img src="/assets/images/proprietor-portrait.jpg" alt="P.V. Kumar — Proprietor, AirTech"
+              <img src="/assets/images/proprietor-portrait.jpg" alt="P.V. Kumar, Founder and Proprietor of AirTech"
                 className="img-fluid" />
             </div>
           </div>
@@ -188,20 +188,20 @@ export default function HomePage() {
               <h2 className="display-6 fw-bold mb-3">The Man Behind AirTech</h2>
             </div>
             <p className="lead text-dark fw-semibold mb-3">
-              How P.V. Kumar’s Uncompromising Engineering Vision Transformed AirTech into a State-Wide Climate Benchmark.
+              Building lasting trust through direct accountability, hands-on engineering, and genuine care for every client.
             </p>
             <p className="proprietor-story-p mb-3">
-              In <strong>2003</strong>, when Tamil Nadu’s air-conditioning market treated cooling merely as boxed commodities and outsourced installations to haphazard third parties, P.V. Kumar recognized a critical void: climate control demanded uncompromising engineering science and profound personal responsibility. Launching Airtech Services with a modest toolkit and an immovable standard of technical perfection, he personally inspected every brazing joint, every electrical run, and every heat-load calculation.
+              When P.V. Kumar started Airtech Services in <strong>2003</strong>, the market treated air conditioning as just another retail appliance sold across the counter. Recognizing that genuine cooling comfort requires scientific discipline and long-term care, he built the company on a simple personal code: climb the ladder yourself, inspect every copper joint, and never recommend equipment a client doesn't truly need.
             </p>
             <p className="proprietor-story-p mb-4">
-              That obsessive dedication to quality caught the eye of Hitachi, earning an <strong>Official Authorized Dealership in 2004</strong> and birthing <strong>AirTech</strong>. Where competitors settled for basic retail, P.V. Kumar envisioned cooling as the lifeblood of Tamil Nadu’s burgeoning infrastructure. Under his visionary leadership, AirTech climbed to unprecedented heights—scaling from precision residential installations to architecting massive multi-zone VRF systems for premier hospitals, universities, and industrial titans across the state. His hands-on ethos remains the company’s heartbeat, proving that true longevity is forged through honest guidance and masterclass execution.
+              His reputation for uncompromising standards earned the official <strong>Hitachi dealership in 2004</strong>, giving birth to <strong>AirTech</strong>. With P.V. Kumar at the helm, the company grew from servicing neighborhood homes into a respected HVAC powerhouse entrusted with central VRF installations across Tamil Nadu's critical hospitals, major institutions, and luxury estates. Even after two decades, his philosophy remains the heartbeat of the organization: honest guidance upfront, zero shortcuts during installation, and being there whenever a customer calls.
             </p>
 
             {/*  Note from the Proprietor  */}
             <div className="proprietor-note-card">
               <div className="proprietor-note-label">Note from the Proprietor</div>
               <p className="proprietor-note-text">
-                “Air conditioning is never just a box mounted on a wall—it is the breath of a home, the productivity of an enterprise, and the reliability of vital healthcare spaces. From our humble beginnings in 2003 to engineering landmark installations across Tamil Nadu, our guiding compass has never wavered: personal engineering accountability, genuine guidance, and absolute mastery in every project we touch.”
+                “When someone invites us to cool their home or workplace, that trust is personal to me. We began in 2003 with our tools and our word. Over twenty years later, as our installations keep growing across Tamil Nadu, that founding promise has never changed: treat every customer's home like our own, give honest engineering advice, and stand firmly behind every unit we install.”
               </p>
               <div className="proprietor-note-footer">
                 <div className="proprietor-note-author">P.V. Kumar</div>
@@ -455,7 +455,7 @@ export default function HomePage() {
         <div className="row g-4 text-center">
           <div className="col-6 col-lg-3 border-end-lg">
             <div className="section-metric-num">
-              <span data-counter="10000">0</span><span className="accent-sign">+</span>
+              <span>XXX</span><span className="accent-sign">+</span>
             </div>
             <div className="section-metric-title">Units Installed in Homes</div>
             <div className="small text-secondary mt-1">Across Metropolitan Chennai</div>
@@ -463,7 +463,7 @@ export default function HomePage() {
 
           <div className="col-6 col-lg-3 border-end-lg">
             <div className="section-metric-num">
-              <span data-counter="19200">0</span><span className="accent-sign">+</span>
+              <span>XXX</span><span className="accent-sign">+</span>
             </div>
             <div className="section-metric-title">Tons (TR) Managed</div>
             <div className="small text-secondary mt-1">Residential Cooling Capacity</div>
@@ -471,7 +471,7 @@ export default function HomePage() {
 
           <div className="col-6 col-lg-3 border-end-lg">
             <div className="section-metric-num">
-              <span data-counter="180">0</span><span className="accent-sign">+</span>
+              <span>XXX</span><span className="accent-sign">+</span>
             </div>
             <div className="section-metric-title">Luxury Villas Completed</div>
             <div className="small text-secondary mt-1">ECR, OMR & Poes Garden</div>
@@ -479,7 +479,7 @@ export default function HomePage() {
 
           <div className="col-6 col-lg-3">
             <div className="section-metric-num">
-              <span data-counter="99">0</span><span className="accent-sign">.2%</span>
+              <span>XXX</span><span className="accent-sign">%</span>
             </div>
             <div className="section-metric-title">First-Time Right Rate</div>
             <div className="small text-secondary mt-1">Certified Hitachi Engineering</div>
@@ -502,8 +502,8 @@ export default function HomePage() {
           <h3 className="h3 fw-bold mb-3">Consultative Sizing & Clean Architectural Installation</h3>
           <p className="mb-4 text-secondary">
             A residential air conditioner is only as dependable as the quality of its installation. At AirTech, our
-            factory-certified technicians adhere to strict installation protocols — including nitrogen pressure testing,
-            micron-level vacuuming, and vibration isolation — ensuring peak cooling performance and years of
+            factory-certified technicians adhere to strict installation protocols, including nitrogen pressure testing,
+            micron-level vacuuming, and vibration isolation, ensuring peak cooling performance and years of
             trouble-free operation under Chennai's coastal weather.
           </p>
 
@@ -626,7 +626,7 @@ export default function HomePage() {
         <div className="row g-4 text-center">
           <div className="col-md-4 border-end-md">
             <div className="section-metric-num">
-              <span data-counter="48500">0</span><span className="accent-sign">+</span>
+              <span>XXX</span><span className="accent-sign">+</span>
             </div>
             <div className="section-metric-title">Tons (TR) Commissioned</div>
             <div className="small mt-1" style={{"color":"#9cb1bc"}}>Commercial Capacity Delivered</div>
@@ -634,7 +634,7 @@ export default function HomePage() {
 
           <div className="col-md-4 border-end-md">
             <div className="section-metric-num">
-              <span data-counter="260">0</span><span className="accent-sign">+</span>
+              <span>XXX</span><span className="accent-sign">+</span>
             </div>
             <div className="section-metric-title">Commercial Projects Built</div>
             <div className="small mt-1" style={{"color":"#9cb1bc"}}>IT Towers, Hospitals & Factories</div>
@@ -642,7 +642,7 @@ export default function HomePage() {
 
           <div className="col-md-4">
             <div className="section-metric-num">
-              <span data-counter="120">0</span><span className="accent-sign">+</span>
+              <span>XXX</span><span className="accent-sign">+</span>
             </div>
             <div className="section-metric-title">Active Enterprise AMCs</div>
             <div className="small mt-1" style={{"color":"#9cb1bc"}}>Continuous Service Contracts</div>
@@ -832,13 +832,13 @@ export default function HomePage() {
             <h3 className="pillar-card-title">Two Decades of Proven Track Record</h3>
             <p className="pillar-card-text">Founded in 2003, AirTech brings over two decades of specialized HVAC
               experience. We have powered Tamil Nadu's climate resilience across demanding summer heatwaves and delivered dependable cooling
-              solutions across more than 10,000 installations.</p>
+              solutions across more than XXX installations.</p>
             <div className="pillar-micro-metric">
               <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
                   d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
               </svg>
-              <span>Founded 2003 • 10,000+ Units Commissioned</span>
+              <span>Founded 2003 • XXX+ Units Commissioned</span>
             </div>
           </div>
         </div>
@@ -1229,7 +1229,7 @@ export default function HomePage() {
           <div className="ac-airflow-drawer">
             <div className="ac-cool-breeze-glow" aria-hidden="true"></div>
             <div className="ac-airflow-content">
-              AirTech was founded in Chennai in <strong>2003</strong> as Airtech Services, and was renamed AirTech upon being appointed an <strong>Official Authorized Hitachi Dealer in 2004</strong>. Over the past two decades, we have been a key contributor to Tamil Nadu's HVAC development, completing over 10,000 installations across luxury villas, apartments, and commercial projects under the direct engineering leadership of our founder, P.V. Kumar.
+              AirTech was founded in Chennai in <strong>2003</strong> as Airtech Services, and officially partnered with <strong>Hitachi as an Authorized Dealer in 2004</strong>. Over the past two decades, we have been a key contributor to Tamil Nadu's HVAC development, completing over XXX installations across luxury villas, apartments, and commercial projects under the direct engineering leadership of our founder, P.V. Kumar.
             </div>
           </div>
         </div>
