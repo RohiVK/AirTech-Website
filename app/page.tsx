@@ -180,10 +180,6 @@ export default function HomePage() {
             <div className="proprietor-portrait-frame">
               <img src="/assets/images/proprietor-portrait.jpg" alt="P.V. Kumar, Founder and Proprietor of AirTech"
                 className="img-fluid" />
-              <div className="proprietor-floating-badge">
-                <span className="badge-name">P.V. Kumar</span>
-                <span className="badge-title">Founder &amp; Managing Proprietor</span>
-              </div>
             </div>
           </div>
 
@@ -206,12 +202,9 @@ export default function HomePage() {
               <p className="proprietor-note-text">
                 “When someone invites us to cool their home or workplace, that trust is personal to me. We began in 2003 with our tools and our word. Over twenty years later, as our installations keep growing across Tamil Nadu, that founding promise has never changed: treat every customer's home like our own, give honest engineering advice, and stand firmly behind every unit we install.”
               </p>
-              <div className="proprietor-note-footer d-flex align-items-center justify-content-between flex-wrap gap-2">
-                <div>
-                  <div className="proprietor-note-author">P.V. Kumar</div>
-                  <div className="proprietor-note-role">Founder &amp; Managing Proprietor</div>
-                </div>
-                <div className="text-muted small fst-italic">AirTech Air Conditioning Services • Chennai</div>
+              <div className="proprietor-note-footer">
+                <div className="proprietor-note-author">P.V. Kumar</div>
+                <div className="proprietor-note-role">Founder &amp; Managing Proprietor</div>
               </div>
             </div>
           </div>
