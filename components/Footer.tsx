@@ -26,7 +26,7 @@ export default function Footer() {
               <li><Link href="/#residential" className="text-white-50">Residential</Link></li>
               <li><Link href="/#commercial" className="text-white-50">Commercial</Link></li>
               <li><Link href="/#why-us" className="text-white-50">Why Us</Link></li>
-              <li><Link href="/faq/" className="text-white-50">FAQ</Link></li>
+              <li><Link href="/#faq" className="text-white-50">FAQ</Link></li>
               <li><Link href="/terms-and-conditions/" className="footer-terms-link">Terms &amp; Conditions</Link></li>
               <li><Link href="/#contact" className="text-white-50">Contact</Link></li>
             </ul>

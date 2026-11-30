@@ -51,7 +51,7 @@ export default function RootLayout({
         />
         <link rel="stylesheet" href="/css/bootstrap.min.css" />
         <link rel="stylesheet" href="/css/aos.css" />
-        <link rel="stylesheet" href="/css/style.css?v=27" />
+        <link rel="stylesheet" href="/css/style.css?v=28" />
       </head>
       <body>
         {/* Preloader */}

@@ -3,6 +3,28 @@
 import React from 'react';
 
 export default function HomePage() {
+  const toggleSplitAc = (element: HTMLElement) => {
+    const unit = element.closest('.split-ac-unit');
+    if (!unit) return;
+    const wasOpen = unit.classList.contains('is-open');
+
+    document.querySelectorAll('.split-ac-unit').forEach((u) => {
+      u.classList.remove('is-open');
+      const tempDisplay = u.querySelector('.ac-led-temp');
+      if (tempDisplay) {
+        tempDisplay.innerHTML = '<span class="temp-val">--</span><span class="temp-unit">&deg;C</span>';
+      }
+    });
+
+    if (!wasOpen) {
+      unit.classList.add('is-open');
+      const tempDisplay = unit.querySelector('.ac-led-temp');
+      if (tempDisplay) {
+        tempDisplay.innerHTML = '<span class="temp-val">24</span><span class="temp-unit">&deg;C</span>';
+      }
+    }
+  };
+
   return (
     <main>
       
@@ -70,7 +92,7 @@ export default function HomePage() {
         {/*  Hero Visual Showcase (Hidden on Mobile view alone, no hover/title)  */}
         <div className="col-lg-5 d-none d-lg-block animate-hero-image">
           <div className="hero-img-box">
-            <img src="assets/images/hero-hvac.jpg"
+            <img src="/assets/images/hero-hvac.jpg"
               alt="AirTech Residential and Commercial Air Conditioning Showcase in Chennai" className="img-fluid" />
           </div>
         </div>
@@ -90,7 +112,7 @@ export default function HomePage() {
         {/*  Visual Showcase Column  */}
         <div className="col-lg-5" data-aos="fade-right">
           <div className="about-photo-wrapper">
-            <img src="assets/images/about-company.jpg" alt="AirTech Engineering Team and Operations in Chennai"
+            <img src="/assets/images/about-company.jpg" alt="AirTech Engineering Team and Operations in Chennai"
               className="img-fluid" />
 
             <div className="about-floating-experience">
@@ -159,7 +181,7 @@ export default function HomePage() {
           {/*  Proprietor Portrait Column (Comes below heading on mobile, left on desktop)  */}
           <div className="col-lg-5" data-aos="fade-right">
             <div className="proprietor-portrait-frame">
-              <img src="assets/images/proprietor-portrait.jpg" alt="P.V. Kumar — Proprietor, AirTech"
+              <img src="/assets/images/proprietor-portrait.jpg" alt="P.V. Kumar — Proprietor, AirTech"
                 className="img-fluid" />
             </div>
           </div>
@@ -219,7 +241,7 @@ export default function HomePage() {
                 <div className="col-md-6">
                   <div className="award-image-card">
                     <div className="award-card-media">
-                      <img src="assets/images/award-trophy-1.jpg" alt="Best Dealer Award for Sales & Engineering"
+                      <img src="/assets/images/award-trophy-1.jpg" alt="Best Dealer Award for Sales & Engineering"
                         className="award-img" />
                     </div>
                     <div className="award-card-body">
@@ -232,7 +254,7 @@ export default function HomePage() {
                 <div className="col-md-6">
                   <div className="award-image-card">
                     <div className="award-card-media">
-                      <img src="assets/images/award-trophy-2.jpg" alt="Legacy Dealer Milestone Trophy"
+                      <img src="/assets/images/award-trophy-2.jpg" alt="Legacy Dealer Milestone Trophy"
                         className="award-img" />
                     </div>
                     <div className="award-card-body">
@@ -250,7 +272,7 @@ export default function HomePage() {
                 <div className="col-md-6">
                   <div className="award-image-card">
                     <div className="award-card-media">
-                      <img src="assets/images/award-trophy-3.jpg"
+                      <img src="/assets/images/award-trophy-3.jpg"
                         alt="Japanese Engineering Protocol Citation" className="award-img" />
                     </div>
                     <div className="award-card-body">
@@ -263,7 +285,7 @@ export default function HomePage() {
                 <div className="col-md-6">
                   <div className="award-image-card">
                     <div className="award-card-media">
-                      <img src="assets/images/award-trophy-4.jpg"
+                      <img src="/assets/images/award-trophy-4.jpg"
                         alt="Premier AMC Service Excellence Award" className="award-img" />
                     </div>
                     <div className="award-card-body">
@@ -303,114 +325,114 @@ export default function HomePage() {
                         <div className="client-logo-track">
           {/*  Set 01: Authentic Client Logos  */}
           <div className="client-logo-item" title="Anna University">
-            <img src="assets/images/clients/anna-university.png" alt="Anna University Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/anna-university.png" alt="Anna University Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Sri Ramachandra Medical Centre">
-            <img src="assets/images/clients/ramachandra-hospital.png" alt="Sri Ramachandra Medical Centre Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/ramachandra-hospital.png" alt="Sri Ramachandra Medical Centre Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Vodafone Idea (Vi)">
-            <img src="assets/images/clients/vodafone-idea.png" alt="Vodafone Idea (Vi) Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/vodafone-idea.png" alt="Vodafone Idea (Vi) Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="VS Hospitals">
-            <img src="assets/images/clients/vs-hospital.png" alt="VS Hospitals Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/vs-hospital.png" alt="VS Hospitals Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Decathlon Sports">
-            <img src="assets/images/clients/decathlon.png" alt="Decathlon Sports Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/decathlon.png" alt="Decathlon Sports Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Prabha Automotive Engineers">
-            <img src="assets/images/clients/prabha-automotive.png" alt="Prabha Automotive Engineers Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/prabha-automotive.png" alt="Prabha Automotive Engineers Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Craftsman Automation">
-            <img src="assets/images/clients/craftsman.png" alt="Craftsman Automation Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/craftsman.png" alt="Craftsman Automation Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Wipro Infrastructure Engineering">
-            <img src="assets/images/clients/wipro.png" alt="Wipro Infrastructure Engineering Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/wipro.png" alt="Wipro Infrastructure Engineering Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Reliance">
-            <img src="assets/images/clients/reliance.png" alt="Reliance Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/reliance.png" alt="Reliance Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Accel Limited">
-            <img src="assets/images/clients/accel.png" alt="Accel Limited Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/accel.png" alt="Accel Limited Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="AG Hospital">
-            <img src="assets/images/clients/ag-hospital.png" alt="AG Hospital Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/ag-hospital.png" alt="AG Hospital Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Hathway Broadband">
-            <img src="assets/images/clients/hathway.png" alt="Hathway Broadband Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/hathway.png" alt="Hathway Broadband Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Haven Sampoorna Catering">
-            <img src="assets/images/clients/sampoorna-catering.png" alt="Haven Sampoorna Catering Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/sampoorna-catering.png" alt="Haven Sampoorna Catering Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Fever 104 FM">
-            <img src="assets/images/clients/fever-fm.png" alt="Fever 104 FM Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/fever-fm.png" alt="Fever 104 FM Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="GenXlead">
-            <img src="assets/images/clients/genx-led.png" alt="GenXlead Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/genx-led.png" alt="GenXlead Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Income Tax Department, Govt of India">
-            <img src="assets/images/clients/income-tax.png" alt="Income Tax Department, Govt of India Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/income-tax.png" alt="Income Tax Department, Govt of India Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="Green Trends">
-            <img src="assets/images/clients/green-trends.png" alt="Green Trends Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/green-trends.png" alt="Green Trends Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" title="NLC India Limited">
-            <img src="assets/images/clients/nlc-india.png" alt="NLC India Limited Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/nlc-india.png" alt="NLC India Limited Official Logo" className="client-logo-img" loading="lazy" />
           </div>
 
           {/*  Set 02: Duplicate for Seamless Infinite Marquee Loop  */}
           <div className="client-logo-item" aria-hidden="true" title="Anna University">
-            <img src="assets/images/clients/anna-university.png" alt="Anna University Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/anna-university.png" alt="Anna University Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Sri Ramachandra Medical Centre">
-            <img src="assets/images/clients/ramachandra-hospital.png" alt="Sri Ramachandra Medical Centre Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/ramachandra-hospital.png" alt="Sri Ramachandra Medical Centre Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Vodafone Idea (Vi)">
-            <img src="assets/images/clients/vodafone-idea.png" alt="Vodafone Idea (Vi) Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/vodafone-idea.png" alt="Vodafone Idea (Vi) Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="VS Hospitals">
-            <img src="assets/images/clients/vs-hospital.png" alt="VS Hospitals Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/vs-hospital.png" alt="VS Hospitals Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Decathlon Sports">
-            <img src="assets/images/clients/decathlon.png" alt="Decathlon Sports Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/decathlon.png" alt="Decathlon Sports Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Prabha Automotive Engineers">
-            <img src="assets/images/clients/prabha-automotive.png" alt="Prabha Automotive Engineers Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/prabha-automotive.png" alt="Prabha Automotive Engineers Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Craftsman Automation">
-            <img src="assets/images/clients/craftsman.png" alt="Craftsman Automation Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/craftsman.png" alt="Craftsman Automation Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Wipro Infrastructure Engineering">
-            <img src="assets/images/clients/wipro.png" alt="Wipro Infrastructure Engineering Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/wipro.png" alt="Wipro Infrastructure Engineering Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Reliance">
-            <img src="assets/images/clients/reliance.png" alt="Reliance Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/reliance.png" alt="Reliance Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Accel Limited">
-            <img src="assets/images/clients/accel.png" alt="Accel Limited Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/accel.png" alt="Accel Limited Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="AG Hospital">
-            <img src="assets/images/clients/ag-hospital.png" alt="AG Hospital Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/ag-hospital.png" alt="AG Hospital Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Hathway Broadband">
-            <img src="assets/images/clients/hathway.png" alt="Hathway Broadband Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/hathway.png" alt="Hathway Broadband Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Haven Sampoorna Catering">
-            <img src="assets/images/clients/sampoorna-catering.png" alt="Haven Sampoorna Catering Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/sampoorna-catering.png" alt="Haven Sampoorna Catering Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Fever 104 FM">
-            <img src="assets/images/clients/fever-fm.png" alt="Fever 104 FM Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/fever-fm.png" alt="Fever 104 FM Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="GenXlead">
-            <img src="assets/images/clients/genx-led.png" alt="GenXlead Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/genx-led.png" alt="GenXlead Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Income Tax Department, Govt of India">
-            <img src="assets/images/clients/income-tax.png" alt="Income Tax Department, Govt of India Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/income-tax.png" alt="Income Tax Department, Govt of India Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="Green Trends">
-            <img src="assets/images/clients/green-trends.png" alt="Green Trends Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/green-trends.png" alt="Green Trends Official Logo" className="client-logo-img" loading="lazy" />
           </div>
           <div className="client-logo-item" aria-hidden="true" title="NLC India Limited">
-            <img src="assets/images/clients/nlc-india.png" alt="NLC India Limited Official Logo" className="client-logo-img" loading="lazy" />
+            <img src="/assets/images/clients/nlc-india.png" alt="NLC India Limited Official Logo" className="client-logo-img" loading="lazy" />
           </div>
         </div>
       </div>
@@ -474,7 +496,7 @@ export default function HomePage() {
       <div className="row align-items-center g-5 mb-5">
         <div className="col-lg-6 d-none d-lg-block" data-aos="fade-right">
           <div className="interactive-photo-frame border shadow-sm">
-            <img src="assets/images/residential-ac.jpg"
+            <img src="/assets/images/residential-ac.jpg"
               alt="Modern Chennai Living Room with Silent Inverter Air Conditioning" className="interactive-photo-img" />
             <div className="photo-caption-strip">
               <span className="photo-caption-title">Architectural Concealed Cooling</span>
@@ -674,7 +696,7 @@ export default function HomePage() {
 
         <div className="col-lg-6 d-none d-lg-block" data-aos="fade-left">
           <div className="interactive-photo-frame border border-white border-opacity-25 shadow-lg">
-            <img src="assets/images/commercial-hvac.jpg"
+            <img src="/assets/images/commercial-hvac.jpg"
               alt="AirTech Commercial HVAC Rooftop and Central Plant Installation" className="interactive-photo-img" />
             <div className="photo-caption-strip">
               <span className="photo-caption-title">Central VRF Plants & BMS Integration</span>
@@ -1169,7 +1191,7 @@ export default function HomePage() {
 
         {/*  Split AC Unit 01  */}
         <div className="split-ac-unit is-open" data-aos="fade-up" data-aos-delay="50">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -1209,7 +1231,7 @@ export default function HomePage() {
 
         {/*  Split AC Unit 02  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="100">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -1249,7 +1271,7 @@ export default function HomePage() {
 
         {/*  Split AC Unit 03  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="150">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -1295,7 +1317,7 @@ export default function HomePage() {
 
         {/*  Split AC Unit 04  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="200">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -1335,7 +1357,7 @@ export default function HomePage() {
 
         {/*  Split AC Unit 05  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="250">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -1375,7 +1397,7 @@ export default function HomePage() {
 
         {/*  Split AC Unit 06  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="300">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -1415,7 +1437,7 @@ export default function HomePage() {
 
         {/*  Split AC Unit 07  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="350">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>

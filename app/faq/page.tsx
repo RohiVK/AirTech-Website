@@ -3,6 +3,28 @@
 import React from 'react';
 
 export default function FaqPage() {
+  const toggleSplitAc = (element: HTMLElement) => {
+    const unit = element.closest('.split-ac-unit');
+    if (!unit) return;
+    const wasOpen = unit.classList.contains('is-open');
+
+    document.querySelectorAll('.split-ac-unit').forEach((u) => {
+      u.classList.remove('is-open');
+      const tempDisplay = u.querySelector('.ac-led-temp');
+      if (tempDisplay) {
+        tempDisplay.innerHTML = '<span class="temp-val">--</span><span class="temp-unit">&deg;C</span>';
+      }
+    });
+
+    if (!wasOpen) {
+      unit.classList.add('is-open');
+      const tempDisplay = unit.querySelector('.ac-led-temp');
+      if (tempDisplay) {
+        tempDisplay.innerHTML = '<span class="temp-val">24</span><span class="temp-unit">&deg;C</span>';
+      }
+    }
+  };
+
   return (
     <div>
       
@@ -28,7 +50,7 @@ export default function FaqPage() {
 
         {/*  Split AC Unit 01  */}
         <div className="split-ac-unit is-open" data-aos="fade-up" data-aos-delay="50">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -68,7 +90,7 @@ export default function FaqPage() {
 
         {/*  Split AC Unit 02  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="100">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -108,7 +130,7 @@ export default function FaqPage() {
 
         {/*  Split AC Unit 03  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="150">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -154,7 +176,7 @@ export default function FaqPage() {
 
         {/*  Split AC Unit 04  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="200">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -194,7 +216,7 @@ export default function FaqPage() {
 
         {/*  Split AC Unit 05  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="250">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -234,7 +256,7 @@ export default function FaqPage() {
 
         {/*  Split AC Unit 06  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="300">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
@@ -274,7 +296,7 @@ export default function FaqPage() {
 
         {/*  Split AC Unit 07  */}
         <div className="split-ac-unit" data-aos="fade-up" data-aos-delay="350">
-          <div className="ac-chassis" onClick={(e) => (window as any).toggleSplitAc?.(e.currentTarget)}>
+          <div className="ac-chassis" onClick={(e) => toggleSplitAc(e.currentTarget)}>
             <div className="ac-top-grille" aria-hidden="true">
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>
               <span className="grille-slat"></span><span className="grille-slat"></span><span className="grille-slat"></span>

@@ -52,7 +52,7 @@ export default function Navbar() {
               <Link className="nav-link" href={`${prefix}#why-us`}>Why Us</Link>
             </li>
             <li className="nav-item">
-              <Link className={`nav-link ${isFaq ? 'active' : ''}`} href="/faq/">FAQ</Link>
+              <Link className="nav-link" href={`${prefix}#faq`}>FAQ</Link>
             </li>
             <li className="nav-item">
               <Link className="nav-link" href={`${prefix}#contact`}>Contact</Link>
