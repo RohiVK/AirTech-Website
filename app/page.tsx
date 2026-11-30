@@ -980,13 +980,7 @@ export default function HomePage() {
                     <div>
                       <div className="testimonial-client-name">Dr. N. Ramanathan</div>
                       <div className="testimonial-client-role">Clinic Director</div>
-                      <div className="testimonial-location-tag">
-                        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                        Kilpauk, Chennai
-                      </div>
+                      <div className="testimonial-location-tag">Kilpauk, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1012,13 +1006,7 @@ export default function HomePage() {
                     <div>
                       <div className="testimonial-client-name">S. Venkatesh</div>
                       <div className="testimonial-client-role">Head of Operations</div>
-                      <div className="testimonial-location-tag">
-                        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                        Guindy, Chennai
-                      </div>
+                      <div className="testimonial-location-tag">Guindy, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1049,13 +1037,7 @@ export default function HomePage() {
                     <div>
                       <div className="testimonial-client-name">Archana Kamath</div>
                       <div className="testimonial-client-role">Principal Architect</div>
-                      <div className="testimonial-location-tag">
-                        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                        Nungambakkam, Chennai
-                      </div>
+                      <div className="testimonial-location-tag">Nungambakkam, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1081,13 +1063,7 @@ export default function HomePage() {
                     <div>
                       <div className="testimonial-client-name">T. S. Vasan</div>
                       <div className="testimonial-client-role">Operations Manager</div>
-                      <div className="testimonial-location-tag">
-                        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                        Mount Road, Chennai
-                      </div>
+                      <div className="testimonial-location-tag">Mount Road, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1118,13 +1094,7 @@ export default function HomePage() {
                     <div>
                       <div className="testimonial-client-name">Deepak &amp; Shalini</div>
                       <div className="testimonial-client-role">Homeowners</div>
-                      <div className="testimonial-location-tag">
-                        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                        K.K. Nagar, Chennai
-                      </div>
+                      <div className="testimonial-location-tag">K.K. Nagar, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1150,13 +1120,7 @@ export default function HomePage() {
                     <div>
                       <div className="testimonial-client-name">Karthik &amp; Radhika</div>
                       <div className="testimonial-client-role">Homeowners</div>
-                      <div className="testimonial-location-tag">
-                        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                        Anna Nagar, Chennai
-                      </div>
+                      <div className="testimonial-location-tag">Anna Nagar, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1187,13 +1151,7 @@ export default function HomePage() {
                     <div>
                       <div className="testimonial-client-name">Arunachalam &amp; Meenakshi</div>
                       <div className="testimonial-client-role">Homeowners</div>
-                      <div className="testimonial-location-tag">
-                        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                        Anna Nagar West, Chennai
-                      </div>
+                      <div className="testimonial-location-tag">Anna Nagar West, Chennai</div>
                     </div>
                   </div>
                 </div>
@@ -1219,13 +1177,7 @@ export default function HomePage() {
                     <div>
                       <div className="testimonial-client-name">Revathi Subramanian</div>
                       <div className="testimonial-client-role">Homeowner</div>
-                      <div className="testimonial-location-tag">
-                        <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                        Mylapore, Chennai
-                      </div>
+                      <div className="testimonial-location-tag">Mylapore, Chennai</div>
                     </div>
                   </div>
                 </div>
