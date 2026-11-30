@@ -114,7 +114,6 @@ function initAirTech() {
   onScroll();
 
   // --- 04. Close Mobile Navbar Collapse On Link Click & Prevent Body Scroll ---
-  const navCollapse = document.getElementById('navbarContent');
   const navLinks = document.querySelectorAll('.navbar-nav .nav-link, .btn-primary-custom');
 
   if (navCollapse) {
