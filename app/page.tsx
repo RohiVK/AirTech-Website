@@ -491,7 +491,7 @@ export default function HomePage() {
         </div>
       </div>
 
-      <div className="row align-items-center g-5 mb-5">
+      <div className="row align-items-center g-4 g-lg-5 mb-4">
         <div className="col-lg-6 d-none d-lg-block" data-aos="fade-right">
           <div className="interactive-photo-frame border shadow-sm">
             <img src="/assets/images/residential-ac.jpg"
@@ -651,7 +651,7 @@ export default function HomePage() {
         </div>
       </div>
 
-      <div className="row align-items-center g-5 mb-5">
+      <div className="row align-items-center g-4 g-lg-5 mb-4">
         <div className="col-lg-6" data-aos="fade-right">
           <p className="lead text-white mb-4">
             Commercial air conditioning demands uncompromising technical rigor: precise heat load simulations, duct
