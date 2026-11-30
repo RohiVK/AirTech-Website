@@ -200,7 +200,7 @@ export default function HomePage() {
             <div className="proprietor-note-card">
               <div className="proprietor-note-label">A Personal Note from the Proprietor</div>
               <p className="proprietor-note-text">
-                “When someone invites us to cool their home or workplace, that trust is personal to me. We began in 2003 with our tools and our word. Over twenty years later, as our installations keep growing across Tamil Nadu, that founding promise has never changed: treat every customer's home like our own, give honest engineering advice, and stand firmly behind every unit we install.”
+                When someone invites us to cool their home or workplace, that trust is personal to me. We began in 2003 with our tools and our word. Over twenty years later, as our installations keep growing across Tamil Nadu, that founding promise has never changed: treat every customer's home like our own, give honest engineering advice, and stand firmly behind every unit we install.
               </p>
               <div className="proprietor-note-footer">
                 <div className="proprietor-note-author">P.V. Kumar</div>
@@ -1119,10 +1119,10 @@ export default function HomePage() {
                 <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="text-success flex-shrink-0">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
                 </svg>
-                <span className="fw-bold text-dark fs-6">Client Feedback &amp; Project Testimonials</span>
+                <span className="fw-bold text-dark fs-6">Want to share your feedback?</span>
               </div>
               <p className="text-secondary small mb-0">
-                Have we engineered, installed, or serviced climate systems for your home or facility? We welcome your direct feedback.
+                We’d love to hear from you.
               </p>
             </div>
             <div className="col-md-5 text-center text-md-end">
