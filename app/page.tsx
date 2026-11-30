@@ -25,6 +25,61 @@ export default function HomePage() {
     }
   };
 
+  const handleTestimonialNav = (direction: 'prev' | 'next') => {
+    if (typeof window === 'undefined') return;
+    const isMobile = window.innerWidth < 992;
+    const targetId = isMobile ? 'testimonialsCarouselMobile' : 'testimonialsCarousel';
+    const targetEl = document.getElementById(targetId);
+    const bs = (window as any).bootstrap;
+    if (targetEl && bs?.Carousel) {
+      const carousel = bs.Carousel.getOrCreateInstance(targetEl, {
+        interval: 4500,
+        ride: 'carousel',
+        wrap: true,
+        touch: true
+      });
+      if (direction === 'prev') {
+        carousel.prev();
+      } else {
+        carousel.next();
+      }
+    }
+  };
+
+  React.useEffect(() => {
+    const initCarousels = () => {
+      const bs = (window as any).bootstrap;
+      if (!bs?.Carousel) return;
+      ['awardsCarousel', 'testimonialsCarousel', 'testimonialsCarouselMobile'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          const instance = bs.Carousel.getOrCreateInstance(el, {
+            interval: id === 'awardsCarousel' ? 4000 : 4500,
+            ride: 'carousel',
+            wrap: true,
+            touch: true,
+            pause: false
+          });
+          instance.cycle();
+        }
+      });
+    };
+
+    if (typeof window !== 'undefined') {
+      if ((window as any).bootstrap) {
+        initCarousels();
+      } else {
+        const timer = setInterval(() => {
+          if ((window as any).bootstrap) {
+            clearInterval(timer);
+            initCarousels();
+          }
+        }, 150);
+        return () => clearInterval(timer);
+      }
+    }
+  }, []);
+
   return (
     <main>
       
@@ -936,14 +991,14 @@ export default function HomePage() {
         </div>
         <div className="col-lg-5 text-lg-end mt-3 mt-lg-0">
           <div className="testimonial-header-nav">
-            <button className="testimonial-nav-btn" type="button" data-bs-target="#testimonialsCarousel"
-              data-bs-slide="prev" aria-label="Previous client testimonial">
+            <button className="testimonial-nav-btn testimonial-prev-btn" type="button"
+              aria-label="Previous client testimonial" onClick={() => handleTestimonialNav('prev')}>
               <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M15 19l-7-7 7-7" />
               </svg>
             </button>
-            <button className="testimonial-nav-btn" type="button" data-bs-target="#testimonialsCarousel"
-              data-bs-slide="next" aria-label="Next client testimonial">
+            <button className="testimonial-nav-btn testimonial-next-btn" type="button"
+              aria-label="Next client testimonial" onClick={() => handleTestimonialNav('next')}>
               <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 5l7 7-7 7" />
               </svg>

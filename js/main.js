@@ -282,23 +282,31 @@ function initAirTech() {
   });
 
   // Testimonial Nav Buttons: Dispatch smoothly to desktop or mobile carousel depending on viewport
-  document.querySelectorAll('.testimonial-nav-btn').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      if (window.innerWidth < 992) {
-        e.preventDefault();
-        e.stopPropagation();
-        const mobEl = document.getElementById('testimonialsCarouselMobile');
-        if (mobEl && typeof bootstrap !== 'undefined' && bootstrap.Carousel) {
-          const carousel = bootstrap.Carousel.getOrCreateInstance(mobEl);
-          if (btn.getAttribute('data-bs-slide') === 'prev') {
-            carousel.prev();
-          } else {
-            carousel.next();
-          }
-        }
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.testimonial-nav-btn');
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const isMobile = window.innerWidth < 992;
+    const targetId = isMobile ? 'testimonialsCarouselMobile' : 'testimonialsCarousel';
+    const targetEl = document.getElementById(targetId);
+    if (targetEl && typeof bootstrap !== 'undefined' && bootstrap.Carousel) {
+      const carousel = bootstrap.Carousel.getOrCreateInstance(targetEl, {
+        interval: 4500,
+        ride: 'carousel',
+        wrap: true,
+        touch: true
+      });
+      const isPrev = btn.classList.contains('testimonial-prev-btn') ||
+                     btn.getAttribute('data-bs-slide') === 'prev' ||
+                     btn.getAttribute('aria-label')?.toLowerCase().includes('prev');
+      if (isPrev) {
+        carousel.prev();
+      } else {
+        carousel.next();
       }
-    });
-  });
+    }
+  }, true);
 
   // Ensure no carousel container or slide retains focus
   document.querySelectorAll('.carousel, .carousel-inner, .carousel-item').forEach(c => {
