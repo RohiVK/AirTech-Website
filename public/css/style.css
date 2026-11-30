@@ -2,6 +2,7 @@
    AIRTECH — CORPORATE AIR-CONDITIONING SOLUTIONS (CHENNAI, INDIA)
    Master Agency Stylesheet (Pillarix Businx Inspired + Bootstrap 5 Integration)
    ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap');
 
 /* --------------------------------------------------------------------------
 
@@ -958,19 +959,32 @@ a {
   font-weight: 700;
 }
 
-/* Executive Proprietor Note Card (Clean Editorial Stationery Style) */
+/* Executive Handwritten Stationery Memo */
 .proprietor-note-card {
+  position: relative;
   background: #ffffff;
-  border: 1px solid rgba(226, 232, 240, 0.9);
-  border-radius: 18px;
-  padding: 34px 38px;
-  box-shadow: 0 10px 32px -4px rgba(38, 50, 56, 0.06), 0 2px 8px -2px rgba(38, 50, 56, 0.03);
+  background: linear-gradient(145deg, #ffffff 0%, #f7fafb 100%);
+  border: 1px solid rgba(27, 173, 180, 0.22);
+  border-left: 4.5px solid var(--airtech-turquoise) !important;
+  border-radius: 20px;
+  padding: 36px 42px;
+  box-shadow: 0 16px 42px -6px rgba(27, 173, 180, 0.08), 0 4px 16px rgba(38, 50, 56, 0.04);
   transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+  overflow: hidden;
 }
 
 .proprietor-note-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 40px -4px rgba(38, 50, 56, 0.09), 0 4px 12px -2px rgba(38, 50, 56, 0.04);
+  box-shadow: 0 20px 48px -6px rgba(27, 173, 180, 0.14), 0 6px 20px rgba(38, 50, 56, 0.06);
+}
+
+.proprietor-note-watermark {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  color: rgba(27, 173, 180, 0.14);
+  pointer-events: none;
+  user-select: none;
 }
 
 .proprietor-note-label {
@@ -978,38 +992,42 @@ a {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.14em;
-  color: #64748b;
-  margin-bottom: 16px;
+  color: var(--airtech-deep-teal);
 }
 
 .proprietor-note-text {
-  font-size: 1.04rem;
-  line-height: 1.82;
-  color: #1e293b;
-  font-style: italic;
-  font-weight: 450;
-  margin-bottom: 22px;
+  font-family: 'Caveat', 'Plus Jakarta Sans', cursive, sans-serif;
+  font-size: 1.54rem;
+  line-height: 1.62;
+  color: #122836;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  margin-bottom: 20px;
 }
 
 .proprietor-note-footer {
-  border-top: 1px solid rgba(226, 232, 240, 0.95);
+  border-top: 1px dashed rgba(27, 173, 180, 0.25);
   padding-top: 16px;
 }
 
-.proprietor-note-author {
-  font-size: 1.05rem;
+.proprietor-note-sig {
+  font-family: 'Caveat', 'Plus Jakarta Sans', cursive, sans-serif;
+  font-size: 2.2rem;
   font-weight: 700;
-  color: #0f172a;
-  letter-spacing: -0.01em;
+  color: #0c202d;
+  line-height: 1.1;
+  display: inline-block;
+  transform: rotate(-1.5deg);
+  letter-spacing: 0.02em;
 }
 
 .proprietor-note-role {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: #64748b;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-top: 3px;
+  letter-spacing: 0.08em;
+  margin-top: 2px;
 }
 
 .proprietor-pillar-pill {
@@ -2676,6 +2694,16 @@ body.mobile-nav-open {
   .interactive-photo-frame {
     min-height: 280px !important;
     height: 320px !important;
+  }
+  .proprietor-note-card {
+    padding: 26px 20px !important;
+  }
+  .proprietor-note-text {
+    font-size: 1.34rem !important;
+    line-height: 1.55 !important;
+  }
+  .proprietor-note-sig {
+    font-size: 1.9rem !important;
   }
 }
 
