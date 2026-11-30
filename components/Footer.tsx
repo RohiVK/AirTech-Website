@@ -14,7 +14,7 @@ export default function Footer() {
             </div>
             <p className="small text-white-50 mb-0">
               AirTech is an established air-conditioning sales, engineering, and maintenance company based in Chennai.
-              Exclusive authorized Hitachi dealer since 2003, delivering comfort, performance, and long-term reliability.
+              Official authorized Hitachi dealer, delivering comfort, performance, and long-term reliability across Tamil Nadu.
             </p>
           </div>
 

@@ -74,7 +74,7 @@ export default function HomePage() {
 
               <div className="col-sm-4 border-end-sm">
                 <div className="metric-number-display">
-                  <span data-counter="15000">0</span><span>+</span>
+                  <span data-counter="10000">0</span><span>+</span>
                 </div>
                 <div className="metric-label-text">Units Installed</div>
               </div>
@@ -83,7 +83,7 @@ export default function HomePage() {
                 <div className="metric-number-display">
                   <span data-counter="100">0</span><span>%</span>
                 </div>
-                <div className="metric-label-text">In-House Engineers</div>
+                <div className="metric-label-text">Factory-Trained Team</div>
               </div>
             </div>
           </div>
@@ -120,8 +120,8 @@ export default function HomePage() {
                 <span>22+</span>
               </div>
               <div className="small text-white-50 mt-2">
-                <strong>Years in Chennai</strong><br />
-                Pioneering high-reliability residential & commercial climate engineering since 2002.
+                <strong>Years of Excellence</strong><br />
+                Pioneering high-reliability residential & commercial climate engineering across Tamil Nadu.
               </div>
             </div>
           </div>
@@ -130,37 +130,31 @@ export default function HomePage() {
         {/*  Editorial Content Column  */}
         <div className="col-lg-7" data-aos="fade-left">
           <div className="text-uppercase fw-bold small text-success mb-2" style={{"letterSpacing":"0.1em"}}>About AirTech</div>
-          <h2 className="display-6 fw-bold mb-4">Two Decades of Cooling Integrity and Technical Mastery.</h2>
+          <h2 className="display-6 fw-bold mb-4">Two Decades of Cooling Integrity and State-Wide Impact.</h2>
 
           <p className="mb-3">
-            Founded in Chennai in <strong>2002</strong>, AirTech was established with a singular objective: to deliver
-            uncompromising comfort, precision engineering, and responsive after-sales service in an industry often
-            challenged by fragmented support.
+            Founded in <strong>2003</strong> as <strong>Airtech Services</strong>, the company began as a dedicated, service-first engineering venture determined to bring thermodynamic rigor, transparency, and responsive technical care to an underserved regional market.
           </p>
           <p className="mb-4">
-            In <strong>2003</strong>, AirTech was appointed as an <strong>Exclusive Authorized Hitachi Dealer</strong>,
-            marking the inception of a continuous 20+ year partnership rooted in factory-grade standards, genuine
-            spares, and deep technical proficiency across Hitachi's advanced inverter and VRF cooling technologies.
+            In <strong>2004</strong>, the organization was rebranded as <strong>AirTech</strong> upon being appointed an <strong>Official Authorized Hitachi Dealer</strong>. From that pivotal milestone onward, AirTech expanded rapidly to become one of the most critical contributors to the development and modernization of Tamil Nadu’s cooling landscape—powering premier hospitals, higher education campuses, industrial facilities, and luxury residences with precision climate systems.
           </p>
 
           <div className="row g-3 mb-4">
             <div className="col-sm-6" data-aos="zoom-in" data-aos-delay="100">
               <div className="p-3 bg-white rounded-3 border h-100 shadow-sm">
                 <div className="fw-bold text-dark mb-1">
-                  Chennai Climate Specialization
+                  Coastal Climate Specialization
                 </div>
-                <p className="small text-secondary mb-0">Custom sizing engineered for Chennai’s high coastal humidity and
-                  peak summer temperatures.</p>
+                <p className="small text-secondary mb-0">Custom heat-load sizing and anti-corrosive fin protection engineered specifically for Tamil Nadu’s coastal humidity and peak summer temperatures.</p>
               </div>
             </div>
 
             <div className="col-sm-6" data-aos="zoom-in" data-aos-delay="200">
               <div className="p-3 bg-white rounded-3 border h-100 shadow-sm">
                 <div className="fw-bold text-dark mb-1">
-                  100% In-House Direct Engineering
+                  Factory-Trained Engineering Team
                 </div>
-                <p className="small text-secondary mb-0">All installations, brazing, and commissioning are executed
-                  exclusively by certified in-house technicians.</p>
+                <p className="small text-secondary mb-0">All installations, nitrogen-purged brazing, and commissioning are executed exclusively by certified, Hitachi-trained technicians.</p>
               </div>
             </div>
           </div>
@@ -194,24 +188,24 @@ export default function HomePage() {
               <h2 className="display-6 fw-bold mb-3">The Man Behind AirTech</h2>
             </div>
             <p className="lead text-dark fw-semibold mb-3">
-              Two Decades of Hands-On Engineering Leadership, Personal Accountability, and Uncompromising Standards in Chennai.
+              How P.V. Kumar’s Uncompromising Engineering Vision Transformed AirTech into a State-Wide Climate Benchmark.
             </p>
             <p className="proprietor-story-p mb-3">
-              When AirTech was established in Chennai in <strong>2002</strong>, the air-conditioning market was dominated by transactional sales and fragmented after-market support. Recognizing that climate systems require scientific rigor, AirTech's proprietor set out to build an engineering-first firm rooted in direct personal responsibility.
+              In <strong>2003</strong>, when Tamil Nadu’s air-conditioning market treated cooling merely as boxed commodities and outsourced installations to haphazard third parties, P.V. Kumar recognized a critical void: climate control demanded uncompromising engineering science and profound personal responsibility. Launching Airtech Services with a modest toolkit and an immovable standard of technical perfection, he personally inspected every brazing joint, every electrical run, and every heat-load calculation.
             </p>
             <p className="proprietor-story-p mb-4">
-              In <strong>2003</strong>, his dedication to OEM precision led to AirTech being appointed an <strong>Exclusive Authorized Hitachi Dealer</strong>. To this day, he personally oversees engineering standards, ensuring that every heat load calculation, coastal corrosion mitigation, and VRF zoning design is executed flawlessly by strictly in-house, factory-trained technicians.
+              That obsessive dedication to quality caught the eye of Hitachi, earning an <strong>Official Authorized Dealership in 2004</strong> and birthing <strong>AirTech</strong>. Where competitors settled for basic retail, P.V. Kumar envisioned cooling as the lifeblood of Tamil Nadu’s burgeoning infrastructure. Under his visionary leadership, AirTech climbed to unprecedented heights—scaling from precision residential installations to architecting massive multi-zone VRF systems for premier hospitals, universities, and industrial titans across the state. His hands-on ethos remains the company’s heartbeat, proving that true longevity is forged through honest guidance and masterclass execution.
             </p>
 
             {/*  Note from the Proprietor  */}
             <div className="proprietor-note-card">
               <div className="proprietor-note-label">Note from the Proprietor</div>
               <p className="proprietor-note-text">
-                “Air-conditioning is not merely installing equipment on a wall—it is living comfort, indoor health, and long-term trust. Over twenty years in Chennai, our founding promise remains unchanged: personal accountability on every project, honest tonnage guidance, and zero compromise on installation quality.”
+                “Air conditioning is never just a box mounted on a wall—it is the breath of a home, the productivity of an enterprise, and the reliability of vital healthcare spaces. From our humble beginnings in 2003 to engineering landmark installations across Tamil Nadu, our guiding compass has never wavered: personal engineering accountability, genuine guidance, and absolute mastery in every project we touch.”
               </p>
               <div className="proprietor-note-footer">
                 <div className="proprietor-note-author">P.V. Kumar</div>
-                <div className="proprietor-note-role">Proprietor</div>
+                <div className="proprietor-note-role">Founder & Managing Proprietor</div>
               </div>
             </div>
 
@@ -461,7 +455,7 @@ export default function HomePage() {
         <div className="row g-4 text-center">
           <div className="col-6 col-lg-3 border-end-lg">
             <div className="section-metric-num">
-              <span data-counter="12800">0</span><span className="accent-sign">+</span>
+              <span data-counter="10000">0</span><span className="accent-sign">+</span>
             </div>
             <div className="section-metric-title">Units Installed in Homes</div>
             <div className="small text-secondary mt-1">Across Metropolitan Chennai</div>
@@ -836,15 +830,15 @@ export default function HomePage() {
               </svg>
             </div>
             <h3 className="pillar-card-title">Two Decades of Proven Track Record</h3>
-            <p className="pillar-card-text">Established in 2002, AirTech brings 22+ continuous years of specialized HVAC
-              experience. We have weathered Chennai’s most demanding summer heatwaves and delivered dependable cooling
-              solutions across more than 15,000 installations.</p>
+            <p className="pillar-card-text">Founded in 2003, AirTech brings over two decades of specialized HVAC
+              experience. We have powered Tamil Nadu's climate resilience across demanding summer heatwaves and delivered dependable cooling
+              solutions across more than 10,000 installations.</p>
             <div className="pillar-micro-metric">
               <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
                   d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
               </svg>
-              <span>Founded 2002 • 15,000+ Units Commissioned</span>
+              <span>Founded 2003 • 10,000+ Units Commissioned</span>
             </div>
           </div>
         </div>
@@ -860,8 +854,8 @@ export default function HomePage() {
                   d="M8.21 13.89L7 21l5-3 5 3-1.21-7.11" />
               </svg>
             </div>
-            <h3 className="pillar-card-title">Exclusive Hitachi Dealership</h3>
-            <p className="pillar-card-text">Partnered since 2003 as an exclusive Hitachi authorized dealer. Clients receive
+            <h3 className="pillar-card-title">Official Hitachi Dealership</h3>
+            <p className="pillar-card-text">Appointed as an official authorized Hitachi dealer in 2004. Clients receive
               direct factory-supplied units, priority technical escalations, 100% authentic OEM spare parts, and full
               manufacturer warranty coverage.</p>
             <div className="pillar-micro-metric">
@@ -869,7 +863,7 @@ export default function HomePage() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
                   d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
               </svg>
-              <span>Hitachi Exclusive Since 2003 • OEM Direct</span>
+              <span>Official Hitachi Dealer From 2004 • OEM Direct</span>
             </div>
           </div>
         </div>
@@ -886,16 +880,16 @@ export default function HomePage() {
                   d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
             </div>
-            <h3 className="pillar-card-title">Strictly In-House Certified Engineers</h3>
-            <p className="pillar-card-text">We never outsource installations or service calls to unverified third-party
-              contractors. Every AirTech technician is full-time, factory-trained on Hitachi protocols,
+            <h3 className="pillar-card-title">Factory-Trained & Certified Technicians</h3>
+            <p className="pillar-card-text">We uphold uncompromising engineering standards across every installation.
+              Every AirTech technician is factory-trained on Hitachi protocols,
               background-verified, and equipped with precision electronic diagnostic instruments.</p>
             <div className="pillar-micro-metric">
               <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
                   d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
               </svg>
-              <span>100% Full-Time Factory-Trained Engineers</span>
+              <span>Hitachi-Certified Field Engineering Team</span>
             </div>
           </div>
         </div>
@@ -1071,7 +1065,7 @@ export default function HomePage() {
                   <div>
                     <p className="rich-testimonial-quote">
                       "We have maintained an Annual Maintenance Contract with AirTech for over seven years across our
-                      healthcare diagnostic centers. Their in-house engineering team conducts proactive preventive
+                      healthcare diagnostic centers. Their certified engineering team conducts proactive preventive
                       checkups, virtually eliminating unscheduled downtime."
                     </p>
                   </div>
@@ -1224,7 +1218,7 @@ export default function HomePage() {
           <div className="ac-airflow-drawer">
             <div className="ac-cool-breeze-glow" aria-hidden="true"></div>
             <div className="ac-airflow-content">
-              AirTech was established in Chennai in <strong>2002</strong> and appointed an <strong>Exclusive Authorized Hitachi Dealer in 2003</strong>. Over the past 22+ years, we have completed over 15,000 installations across luxury villas, apartments, and commercial projects in Chennai under the direct engineering leadership of our proprietor, P.V. Kumar.
+              AirTech was founded in Chennai in <strong>2003</strong> as Airtech Services, and was renamed AirTech upon being appointed an <strong>Official Authorized Hitachi Dealer in 2004</strong>. Over the past two decades, we have been a key contributor to Tamil Nadu's HVAC development, completing over 10,000 installations across luxury villas, apartments, and commercial projects under the direct engineering leadership of our founder, P.V. Kumar.
             </div>
           </div>
         </div>
