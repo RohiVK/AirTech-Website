@@ -977,8 +977,11 @@ export default function HomePage() {
 
                   <div className="testimonial-client-meta">
                     <div className="testimonial-client-name">Dr. N. Ramanathan</div>
-                    <div className="testimonial-client-role">Clinic Director</div>
-                    <div className="testimonial-location-tag">Kilpauk, Chennai</div>
+                    <div className="testimonial-client-detail">
+                      <span className="testimonial-client-role">Clinic Director</span>
+                      <span className="testimonial-meta-separator">•</span>
+                      <span className="testimonial-client-location">Kilpauk, Chennai</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1000,8 +1003,11 @@ export default function HomePage() {
 
                   <div className="testimonial-client-meta">
                     <div className="testimonial-client-name">S. Venkatesh</div>
-                    <div className="testimonial-client-role">Head of Operations</div>
-                    <div className="testimonial-location-tag">Guindy, Chennai</div>
+                    <div className="testimonial-client-detail">
+                      <span className="testimonial-client-role">Head of Operations</span>
+                      <span className="testimonial-meta-separator">•</span>
+                      <span className="testimonial-client-location">Guindy, Chennai</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1028,8 +1034,11 @@ export default function HomePage() {
 
                   <div className="testimonial-client-meta">
                     <div className="testimonial-client-name">Archana Kamath</div>
-                    <div className="testimonial-client-role">Principal Architect</div>
-                    <div className="testimonial-location-tag">Nungambakkam, Chennai</div>
+                    <div className="testimonial-client-detail">
+                      <span className="testimonial-client-role">Principal Architect</span>
+                      <span className="testimonial-meta-separator">•</span>
+                      <span className="testimonial-client-location">Nungambakkam, Chennai</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1051,8 +1060,11 @@ export default function HomePage() {
 
                   <div className="testimonial-client-meta">
                     <div className="testimonial-client-name">T. S. Vasan</div>
-                    <div className="testimonial-client-role">Operations Manager</div>
-                    <div className="testimonial-location-tag">Mount Road, Chennai</div>
+                    <div className="testimonial-client-detail">
+                      <span className="testimonial-client-role">Operations Manager</span>
+                      <span className="testimonial-meta-separator">•</span>
+                      <span className="testimonial-client-location">Mount Road, Chennai</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1079,8 +1091,11 @@ export default function HomePage() {
 
                   <div className="testimonial-client-meta">
                     <div className="testimonial-client-name">Deepak &amp; Shalini</div>
-                    <div className="testimonial-client-role">Homeowners</div>
-                    <div className="testimonial-location-tag">K.K. Nagar, Chennai</div>
+                    <div className="testimonial-client-detail">
+                      <span className="testimonial-client-role">Homeowners</span>
+                      <span className="testimonial-meta-separator">•</span>
+                      <span className="testimonial-client-location">K.K. Nagar, Chennai</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1102,8 +1117,11 @@ export default function HomePage() {
 
                   <div className="testimonial-client-meta">
                     <div className="testimonial-client-name">Karthik &amp; Radhika</div>
-                    <div className="testimonial-client-role">Homeowners</div>
-                    <div className="testimonial-location-tag">Anna Nagar, Chennai</div>
+                    <div className="testimonial-client-detail">
+                      <span className="testimonial-client-role">Homeowners</span>
+                      <span className="testimonial-meta-separator">•</span>
+                      <span className="testimonial-client-location">Anna Nagar, Chennai</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1130,8 +1148,11 @@ export default function HomePage() {
 
                   <div className="testimonial-client-meta">
                     <div className="testimonial-client-name">Arunachalam &amp; Meenakshi</div>
-                    <div className="testimonial-client-role">Homeowners</div>
-                    <div className="testimonial-location-tag">Anna Nagar West, Chennai</div>
+                    <div className="testimonial-client-detail">
+                      <span className="testimonial-client-role">Homeowners</span>
+                      <span className="testimonial-meta-separator">•</span>
+                      <span className="testimonial-client-location">Anna Nagar West, Chennai</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1153,8 +1174,11 @@ export default function HomePage() {
 
                   <div className="testimonial-client-meta">
                     <div className="testimonial-client-name">Revathi Subramanian</div>
-                    <div className="testimonial-client-role">Homeowner</div>
-                    <div className="testimonial-location-tag">Mylapore, Chennai</div>
+                    <div className="testimonial-client-detail">
+                      <span className="testimonial-client-role">Homeowner</span>
+                      <span className="testimonial-meta-separator">•</span>
+                      <span className="testimonial-client-location">Mylapore, Chennai</span>
+                    </div>
                   </div>
                 </div>
               </div>

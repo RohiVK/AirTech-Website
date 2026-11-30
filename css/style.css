@@ -1447,32 +1447,37 @@ a {
   margin-top: auto;
 }
 
-.testimonial-client-avatar {
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, rgba(27, 173, 180, 0.12) 0%, rgba(95, 187, 70, 0.12) 100%);
-  border: 1.5px solid var(--airtech-turquoise);
-  color: var(--airtech-deep-teal);
-  font-weight: 700;
-  font-size: 0.92rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
 .testimonial-client-name {
-  font-size: 0.96rem;
+  font-size: 1.02rem;
   font-weight: 700;
   color: var(--airtech-charcoal-dark);
-  margin-bottom: 2px;
+  line-height: 1.3;
+}
+
+.testimonial-client-detail {
+  font-size: 0.84rem;
+  color: var(--airtech-muted);
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
 }
 
 .testimonial-client-role {
-  font-size: 0.8rem;
-  color: var(--airtech-muted);
-  line-height: 1.3;
+  font-weight: 500;
+  color: #556970;
+}
+
+.testimonial-meta-separator {
+  color: var(--airtech-turquoise);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.testimonial-client-location {
+  font-weight: 600;
+  color: var(--airtech-deep-teal);
 }
 
 @media (max-width: 991px) {
