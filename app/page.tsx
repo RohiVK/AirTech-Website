@@ -164,16 +164,19 @@ export default function HomePage() {
 
       {/*  The Man Behind AirTech: Executive Showcase  */}
       <div className="proprietor-full-showcase mt-5 pt-5 border-top" id="proprietor" data-aos="fade-up">
-        <div className="row align-items-stretch g-5">
+        {/* Section Header */}
+        <div className="text-center mb-5" data-aos="fade-up">
+          <div className="text-uppercase fw-bold small text-success mb-2" style={{"letterSpacing":"0.12em"}}>Leadership &amp; Vision</div>
+          <h2 className="display-6 fw-bold mb-3">The Man Behind AirTech</h2>
+          <p className="lead text-dark fw-semibold mx-auto mb-0" style={{"maxWidth":"720px"}}>
+            Building lasting trust through direct accountability, hands-on engineering, and genuine care for every client.
+          </p>
+        </div>
 
-          {/*  Mobile-Only Heading: positioned directly above portrait in mobile view  */}
-          <div className="col-12 d-lg-none" data-aos="fade-up">
-            <div className="text-uppercase fw-bold small text-success mb-2" style={{"letterSpacing":"0.12em"}}>Leadership & Vision</div>
-            <h2 className="display-6 fw-bold mb-0">The Man Behind AirTech</h2>
-          </div>
-
-          {/*  Proprietor Portrait Column (Expanded to col-lg-6 for balanced executive presence)  */}
-          <div className="col-lg-6" data-aos="fade-right">
+        {/* Story & Portrait Row */}
+        <div className="row align-items-center g-4 g-lg-5 mb-4">
+          {/* Proprietor Portrait Column */}
+          <div className="col-lg-5 col-md-5" data-aos="fade-right">
             <div className="proprietor-portrait-frame">
               <img src="/assets/images/proprietor-portrait.jpg" alt="P.V. Kumar, Founder and Proprietor of AirTech"
                 className="img-fluid" />
@@ -184,37 +187,34 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/*  Story & Note Column  */}
-          <div className="col-lg-6" data-aos="fade-left">
-            {/*  Desktop-Only Heading  */}
-            <div className="d-none d-lg-block">
-              <div className="text-uppercase fw-bold small text-success mb-2" style={{"letterSpacing":"0.12em"}}>Leadership & Vision</div>
-              <h2 className="display-6 fw-bold mb-3">The Man Behind AirTech</h2>
-            </div>
-            <p className="lead text-dark fw-semibold mb-3">
-              Building lasting trust through direct accountability, hands-on engineering, and genuine care for every client.
-            </p>
+          {/* Story Column */}
+          <div className="col-lg-7 col-md-7" data-aos="fade-left">
             <p className="proprietor-story-p mb-3">
               When P.V. Kumar started Airtech Services in <strong>2003</strong>, the market treated air conditioning as just another retail appliance sold across the counter. Recognizing that genuine cooling comfort requires scientific discipline and long-term care, he built the company on a simple personal code: climb the ladder yourself, inspect every copper joint, and never recommend equipment a client doesn't truly need.
             </p>
-            <p className="proprietor-story-p mb-4">
+            <p className="proprietor-story-p mb-0">
               His reputation for uncompromising standards earned the official <strong>Hitachi dealership in 2004</strong>, giving birth to <strong>AirTech</strong>. With P.V. Kumar at the helm, the company grew from servicing neighborhood homes into a respected HVAC powerhouse entrusted with central VRF installations across Tamil Nadu's critical hospitals, major institutions, and luxury estates. Even after two decades, his philosophy remains the heartbeat of the organization: honest guidance upfront, zero shortcuts during installation, and being there whenever a customer calls.
             </p>
+          </div>
+        </div>
 
-            {/*  Note from the Proprietor  */}
+        {/* Note from the Proprietor Banner */}
+        <div className="row justify-content-center" data-aos="fade-up">
+          <div className="col-lg-11 col-xl-10">
             <div className="proprietor-note-card">
-              <div className="proprietor-note-label">Note from the Proprietor</div>
+              <div className="proprietor-note-label">A Personal Note from the Proprietor</div>
               <p className="proprietor-note-text">
                 “When someone invites us to cool their home or workplace, that trust is personal to me. We began in 2003 with our tools and our word. Over twenty years later, as our installations keep growing across Tamil Nadu, that founding promise has never changed: treat every customer's home like our own, give honest engineering advice, and stand firmly behind every unit we install.”
               </p>
-              <div className="proprietor-note-footer">
-                <div className="proprietor-note-author">P.V. Kumar</div>
-                <div className="proprietor-note-role">Founder & Managing Proprietor</div>
+              <div className="proprietor-note-footer d-flex align-items-center justify-content-between flex-wrap gap-2">
+                <div>
+                  <div className="proprietor-note-author">P.V. Kumar</div>
+                  <div className="proprietor-note-role">Founder &amp; Managing Proprietor</div>
+                </div>
+                <div className="text-muted small fst-italic">AirTech Air Conditioning Services • Chennai</div>
               </div>
             </div>
-
           </div>
-
         </div>
       </div>
 
@@ -836,13 +836,6 @@ export default function HomePage() {
             <p className="pillar-card-text">Founded in 2003, AirTech brings over two decades of specialized HVAC
               experience. We have powered Tamil Nadu's climate resilience across demanding summer heatwaves and delivered dependable cooling
               solutions across more than XXX installations.</p>
-            <div className="pillar-micro-metric">
-              <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
-                  d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-              </svg>
-              <span>Founded 2003 • XXX+ Units Commissioned</span>
-            </div>
           </div>
         </div>
 
@@ -861,13 +854,6 @@ export default function HomePage() {
             <p className="pillar-card-text">Appointed as an official authorized Hitachi dealer in 2004. Clients receive
               direct factory-supplied units, priority technical escalations, 100% authentic OEM spare parts, and full
               manufacturer warranty coverage.</p>
-            <div className="pillar-micro-metric">
-              <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
-                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-              </svg>
-              <span>Official Hitachi Dealer From 2004 • OEM Direct</span>
-            </div>
           </div>
         </div>
 
@@ -887,13 +873,6 @@ export default function HomePage() {
             <p className="pillar-card-text">We uphold uncompromising engineering standards across every installation.
               Every AirTech technician is factory-trained on Hitachi protocols,
               background-verified, and equipped with precision electronic diagnostic instruments.</p>
-            <div className="pillar-micro-metric">
-              <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
-                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-              </svg>
-              <span>Hitachi-Certified Field Engineering Team</span>
-            </div>
           </div>
         </div>
 
@@ -911,13 +890,6 @@ export default function HomePage() {
             <p className="pillar-card-text">Clear, itemized engineering proposals with zero hidden costs. Copper gauge
               thickness, electrical cabling specifications, vibration isolators, and mounting bracket grades are
               documented upfront in writing before work begins.</p>
-            <div className="pillar-micro-metric">
-              <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
-                  d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-              </svg>
-              <span>Itemized Material Specs • Zero Hidden Costs</span>
-            </div>
           </div>
         </div>
 
@@ -935,13 +907,6 @@ export default function HomePage() {
             <p className="pillar-card-text">From whisper-quiet multi-split installations for coastal luxury residences in
               ECR & Boat Club to multi-floor 100+ Ton VRF installations with building management automation in OMR tech
               parks, our technical capabilities scale seamlessly.</p>
-            <div className="pillar-micro-metric">
-              <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
-                  d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z" />
-              </svg>
-              <span>Villas to High-Rise Central VRF Plants</span>
-            </div>
           </div>
         </div>
 
@@ -960,13 +925,6 @@ export default function HomePage() {
             <p className="pillar-card-text">Strategically positioned engineering service vehicles stocked with genuine
               Hitachi diagnostic tools and critical spares cover North, Central, and South Chennai corridors to assure
               swift on-site technical resolution during peak heatwaves.</p>
-            <div className="pillar-micro-metric">
-              <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5"
-                  d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-              <span>Metro-Wide Spares Stocking & Fast Dispatch</span>
-            </div>
           </div>
         </div>
       </div>
@@ -1167,13 +1125,32 @@ export default function HomePage() {
         </div>
 
         {/* Share Experience Callout */}
-        <div className="text-center mt-4 pt-2" data-aos="fade-up">
-          <div className="d-inline-flex flex-wrap align-items-center justify-content-center gap-2 px-4 py-2 rounded-pill bg-white border shadow-sm small text-secondary">
-            <span>Want to share your experience with AirTech?</span>
-            <a href="mailto:airtech.admin@gmail.com?subject=Client%20Experience%20%2F%20Testimonial" className="text-success fw-bold text-decoration-none">
-              Email us at airtech.admin@gmail.com
-            </a>
-            <span className="text-muted">(Subject: Client Experience / Testimonial)</span>
+        <div className="testimonial-share-box mt-5 p-4 rounded-4" data-aos="fade-up">
+          <div className="row align-items-center justify-content-between g-3 text-center text-md-start">
+            <div className="col-md-7">
+              <div className="d-flex align-items-center justify-content-center justify-content-md-start gap-2 mb-1">
+                <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="text-success flex-shrink-0">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                </svg>
+                <span className="fw-bold text-dark fs-6">Want to share your experience with AirTech?</span>
+              </div>
+              <p className="text-secondary small mb-0">
+                We value our clients’ genuine feedback. Share your project experience or service review directly with our leadership team.
+              </p>
+            </div>
+            <div className="col-md-5 text-center text-md-end">
+              <a
+                href="mailto:airtech.admin@gmail.com?subject=Client%20Experience%20%2F%20Testimonial"
+                className="btn btn-dark btn-sm rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-2"
+                style={{ backgroundColor: 'var(--airtech-charcoal)', borderColor: 'var(--airtech-charcoal)' }}
+              >
+                <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                <span>Email us at airtech.admin@gmail.com</span>
+              </a>
+              <div className="text-muted mt-1" style={{ fontSize: '0.75rem' }}>(Subject: Client Experience / Testimonial)</div>
+            </div>
           </div>
         </div>
 

@@ -33,6 +33,11 @@ export const metadata: Metadata = {
     description: 'Delivering dependable Hitachi air-conditioning solutions across Chennai for 22+ years.',
     images: ['/assets/images/hero-hvac.jpg'],
   },
+  icons: {
+    icon: '/assets/images/favicon.png',
+    shortcut: '/assets/images/favicon.png',
+    apple: '/assets/images/favicon.png',
+  },
 };
 
 export default function RootLayout({
@@ -43,6 +48,8 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+        <link rel="apple-touch-icon" href="/assets/images/favicon.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
