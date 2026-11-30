@@ -164,7 +164,7 @@ export default function HomePage() {
 
       {/*  The Man Behind AirTech: Executive Showcase  */}
       <div className="proprietor-full-showcase mt-5 pt-5 border-top" id="proprietor" data-aos="fade-up">
-        <div className="row align-items-center g-5">
+        <div className="row align-items-stretch g-5">
 
           {/*  Mobile-Only Heading: positioned directly above portrait in mobile view  */}
           <div className="col-12 d-lg-none" data-aos="fade-up">
@@ -172,16 +172,20 @@ export default function HomePage() {
             <h2 className="display-6 fw-bold mb-0">The Man Behind AirTech</h2>
           </div>
 
-          {/*  Proprietor Portrait Column  */}
-          <div className="col-lg-5" data-aos="fade-right">
+          {/*  Proprietor Portrait Column (Expanded to col-lg-6 for balanced executive presence)  */}
+          <div className="col-lg-6" data-aos="fade-right">
             <div className="proprietor-portrait-frame">
               <img src="/assets/images/proprietor-portrait.jpg" alt="P.V. Kumar, Founder and Proprietor of AirTech"
                 className="img-fluid" />
+              <div className="proprietor-floating-badge">
+                <span className="badge-name">P.V. Kumar</span>
+                <span className="badge-title">Founder &amp; Managing Proprietor</span>
+              </div>
             </div>
           </div>
 
           {/*  Story & Note Column  */}
-          <div className="col-lg-7" data-aos="fade-left">
+          <div className="col-lg-6" data-aos="fade-left">
             {/*  Desktop-Only Heading  */}
             <div className="d-none d-lg-block">
               <div className="text-uppercase fw-bold small text-success mb-2" style={{"letterSpacing":"0.12em"}}>Leadership & Vision</div>
@@ -682,8 +686,7 @@ export default function HomePage() {
             <div>
               <h4 className="h6 fw-bold text-white mb-1">Guaranteed Comprehensive Commercial AMCs</h4>
               <p className="small mb-0" style={{"color":"#c4d8dc"}}>Contractual uptime guarantees, designated lead engineers,
-                24/7 on-call breakdown coverage, quarterly oil & compressor health audits, and direct factory spare
-                availability.</p>
+                quarterly oil & compressor health audits, and direct factory spare availability.</p>
             </div>
           </div>
         </div>
