@@ -952,8 +952,8 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/*  Testimonials Auto Carousel  */}
-      <div id="testimonialsCarousel" className="carousel slide position-relative" style={{"zIndex":"10"}} data-bs-ride="carousel" data-bs-interval="4500"
+      {/*  Desktop Testimonials Auto Carousel (2 Cards Per Slide)  */}
+      <div id="testimonialsCarousel" className="carousel slide position-relative d-none d-lg-block" style={{"zIndex":"10"}} data-bs-ride="carousel" data-bs-interval="4500"
         data-bs-pause="false" data-bs-keyboard="false" data-bs-touch="true" data-aos="fade-up">
 
         <div className="carousel-inner">
@@ -976,11 +976,9 @@ export default function HomePage() {
                   </div>
 
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-name">Dr. N. Ramanathan</div>
-                    <div className="testimonial-client-detail">
-                      <span className="testimonial-client-role">Clinic Director</span>
-                      <span className="testimonial-meta-separator">•</span>
-                      <span className="testimonial-client-location">Kilpauk, Chennai</span>
+                    <div className="testimonial-client-signature">
+                      <span className="testimonial-client-name">Dr. N. Ramanathan,</span>
+                      <span className="testimonial-client-location">Kilpauk</span>
                     </div>
                   </div>
                 </div>
@@ -1002,11 +1000,9 @@ export default function HomePage() {
                   </div>
 
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-name">S. Venkatesh</div>
-                    <div className="testimonial-client-detail">
-                      <span className="testimonial-client-role">Head of Operations</span>
-                      <span className="testimonial-meta-separator">•</span>
-                      <span className="testimonial-client-location">Guindy, Chennai</span>
+                    <div className="testimonial-client-signature">
+                      <span className="testimonial-client-name">S. Venkatesh,</span>
+                      <span className="testimonial-client-location">Guindy</span>
                     </div>
                   </div>
                 </div>
@@ -1033,11 +1029,9 @@ export default function HomePage() {
                   </div>
 
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-name">Archana Kamath</div>
-                    <div className="testimonial-client-detail">
-                      <span className="testimonial-client-role">Principal Architect</span>
-                      <span className="testimonial-meta-separator">•</span>
-                      <span className="testimonial-client-location">Nungambakkam, Chennai</span>
+                    <div className="testimonial-client-signature">
+                      <span className="testimonial-client-name">Archana Kamath,</span>
+                      <span className="testimonial-client-location">Nungambakkam</span>
                     </div>
                   </div>
                 </div>
@@ -1059,11 +1053,9 @@ export default function HomePage() {
                   </div>
 
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-name">T. S. Vasan</div>
-                    <div className="testimonial-client-detail">
-                      <span className="testimonial-client-role">Operations Manager</span>
-                      <span className="testimonial-meta-separator">•</span>
-                      <span className="testimonial-client-location">Mount Road, Chennai</span>
+                    <div className="testimonial-client-signature">
+                      <span className="testimonial-client-name">T. S. Vasan,</span>
+                      <span className="testimonial-client-location">Mount Road</span>
                     </div>
                   </div>
                 </div>
@@ -1090,11 +1082,9 @@ export default function HomePage() {
                   </div>
 
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-name">Deepak &amp; Shalini</div>
-                    <div className="testimonial-client-detail">
-                      <span className="testimonial-client-role">Homeowners</span>
-                      <span className="testimonial-meta-separator">•</span>
-                      <span className="testimonial-client-location">K.K. Nagar, Chennai</span>
+                    <div className="testimonial-client-signature">
+                      <span className="testimonial-client-name">Deepak &amp; Shalini,</span>
+                      <span className="testimonial-client-location">K.K. Nagar</span>
                     </div>
                   </div>
                 </div>
@@ -1116,11 +1106,9 @@ export default function HomePage() {
                   </div>
 
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-name">Karthik &amp; Radhika</div>
-                    <div className="testimonial-client-detail">
-                      <span className="testimonial-client-role">Homeowners</span>
-                      <span className="testimonial-meta-separator">•</span>
-                      <span className="testimonial-client-location">Anna Nagar, Chennai</span>
+                    <div className="testimonial-client-signature">
+                      <span className="testimonial-client-name">Karthik &amp; Radhika,</span>
+                      <span className="testimonial-client-location">Anna Nagar</span>
                     </div>
                   </div>
                 </div>
@@ -1147,11 +1135,9 @@ export default function HomePage() {
                   </div>
 
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-name">Arunachalam &amp; Meenakshi</div>
-                    <div className="testimonial-client-detail">
-                      <span className="testimonial-client-role">Homeowners</span>
-                      <span className="testimonial-meta-separator">•</span>
-                      <span className="testimonial-client-location">Anna Nagar West, Chennai</span>
+                    <div className="testimonial-client-signature">
+                      <span className="testimonial-client-name">Arunachalam &amp; Meenakshi,</span>
+                      <span className="testimonial-client-location">Anna Nagar West</span>
                     </div>
                   </div>
                 </div>
@@ -1173,11 +1159,9 @@ export default function HomePage() {
                   </div>
 
                   <div className="testimonial-client-meta">
-                    <div className="testimonial-client-name">Revathi Subramanian</div>
-                    <div className="testimonial-client-detail">
-                      <span className="testimonial-client-role">Homeowner</span>
-                      <span className="testimonial-meta-separator">•</span>
-                      <span className="testimonial-client-location">Mylapore, Chennai</span>
+                    <div className="testimonial-client-signature">
+                      <span className="testimonial-client-name">Revathi Subramanian,</span>
+                      <span className="testimonial-client-location">Mylapore</span>
                     </div>
                   </div>
                 </div>
@@ -1186,7 +1170,7 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/*  Carousel Indicators  */}
+        {/*  Carousel Indicators (Desktop: 4 Slides)  */}
         <div className="d-flex align-items-center justify-content-center mt-4 pt-3">
           <div className="carousel-indicators position-static m-0 gap-2">
             <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="0" className="active"
@@ -1199,6 +1183,212 @@ export default function HomePage() {
               aria-label="Slide 4"></button>
           </div>
         </div>
+      </div>
+
+      {/*  Mobile Testimonials Auto Carousel (1 Card Per Slide)  */}
+      <div id="testimonialsCarouselMobile" className="carousel slide position-relative d-block d-lg-none" style={{"zIndex":"10"}} data-bs-ride="carousel" data-bs-interval="4500"
+        data-bs-pause="false" data-bs-keyboard="false" data-bs-touch="true">
+
+        <div className="carousel-inner">
+          {/*  Mobile Slide 01  */}
+          <div className="carousel-item active">
+            <div className="rich-testimonial-card">
+              <div>
+                <div className="testimonial-quote-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                  </svg>
+                </div>
+                <p className="rich-testimonial-quote">
+                  "A reliable cooling system is essential for our diagnostic clinic. We have trusted AirTech with our annual maintenance contract for over four years. Their technicians are prompt, courteous, and always use genuine Hitachi spares. It gives us complete peace of mind."
+                </p>
+              </div>
+              <div className="testimonial-client-meta">
+                <div className="testimonial-client-signature">
+                  <span className="testimonial-client-name">Dr. N. Ramanathan,</span>
+                  <span className="testimonial-client-location">Kilpauk</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/*  Mobile Slide 02  */}
+          <div className="carousel-item">
+            <div className="rich-testimonial-card">
+              <div>
+                <div className="testimonial-quote-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                  </svg>
+                </div>
+                <p className="rich-testimonial-quote">
+                  "AirTech managed the complete cassette AC installation across both floors of our office in Guindy. The piping layout was clean, the outdoor stands were fabricated sturdily on the terrace, and airflow across all workstations is perfectly balanced. A truly professional team."
+                </p>
+              </div>
+              <div className="testimonial-client-meta">
+                <div className="testimonial-client-signature">
+                  <span className="testimonial-client-name">S. Venkatesh,</span>
+                  <span className="testimonial-client-location">Guindy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/*  Mobile Slide 03  */}
+          <div className="carousel-item">
+            <div className="rich-testimonial-card">
+              <div>
+                <div className="testimonial-quote-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                  </svg>
+                </div>
+                <p className="rich-testimonial-quote">
+                  "As an architectural firm, visual aesthetics in our studio space are paramount. AirTech took great care with the piping routes and grille alignments, matching our modern industrial ceiling theme. Functional cooling paired with flawless aesthetic execution."
+                </p>
+              </div>
+              <div className="testimonial-client-meta">
+                <div className="testimonial-client-signature">
+                  <span className="testimonial-client-name">Archana Kamath,</span>
+                  <span className="testimonial-client-location">Nungambakkam</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/*  Mobile Slide 04  */}
+          <div className="carousel-item">
+            <div className="rich-testimonial-card">
+              <div>
+                <div className="testimonial-quote-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                  </svg>
+                </div>
+                <p className="rich-testimonial-quote">
+                  "AirTech manages the air conditioning systems across our three branch offices in Chennai. Their technicians arrive promptly for scheduled visits, maintain thorough service logs, and provide transparent billing for any parts replacement. Dealing with them is simple and professional."
+                </p>
+              </div>
+              <div className="testimonial-client-meta">
+                <div className="testimonial-client-signature">
+                  <span className="testimonial-client-name">T. S. Vasan,</span>
+                  <span className="testimonial-client-location">Mount Road</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/*  Mobile Slide 05  */}
+          <div className="carousel-item">
+            <div className="rich-testimonial-card">
+              <div>
+                <div className="testimonial-quote-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                  </svg>
+                </div>
+                <p className="rich-testimonial-quote">
+                  "We replaced an older AC in our bedroom because the outdoor unit's vibration was humming through the shared balcony wall all night. The Hitachi unit AirTech installed is remarkably quiet, and they mounted the outdoor unit on heavy rubber dampers. We can finally sleep through the night without that low hum."
+                </p>
+              </div>
+              <div className="testimonial-client-meta">
+                <div className="testimonial-client-signature">
+                  <span className="testimonial-client-name">Deepak &amp; Shalini,</span>
+                  <span className="testimonial-client-location">K.K. Nagar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/*  Mobile Slide 06  */}
+          <div className="carousel-item">
+            <div className="rich-testimonial-card">
+              <div>
+                <div className="testimonial-quote-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                  </svg>
+                </div>
+                <p className="rich-testimonial-quote">
+                  "Our bedroom AC was dripping water onto the floor. AirTech came, found the issue right away, and fixed it in a single visit. It hasn't leaked since."
+                </p>
+              </div>
+              <div className="testimonial-client-meta">
+                <div className="testimonial-client-signature">
+                  <span className="testimonial-client-name">Karthik &amp; Radhika,</span>
+                  <span className="testimonial-client-location">Anna Nagar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/*  Mobile Slide 07  */}
+          <div className="carousel-item">
+            <div className="rich-testimonial-card">
+              <div>
+                <div className="testimonial-quote-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                  </svg>
+                </div>
+                <p className="rich-testimonial-quote">
+                  "We were ready to buy a much bigger, more expensive AC because our bedroom gets very hot in the afternoon. Mr. Kumar told us honestly that we didn't need it and suggested a smaller model that would do the job just as well. It cools great and saved us money upfront."
+                </p>
+              </div>
+              <div className="testimonial-client-meta">
+                <div className="testimonial-client-signature">
+                  <span className="testimonial-client-name">Arunachalam &amp; Meenakshi,</span>
+                  <span className="testimonial-client-location">Anna Nagar West</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/*  Mobile Slide 08  */}
+          <div className="carousel-item">
+            <div className="rich-testimonial-card">
+              <div>
+                <div className="testimonial-quote-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                  </svg>
+                </div>
+                <p className="rich-testimonial-quote">
+                  "I live in Bangalore, so I needed someone trustworthy to service the ACs at my parents' house in Chennai. AirTech arrived on time, treated my parents with great respect, and did a thorough job without overcharging. That kind of peace of mind is rare."
+                </p>
+              </div>
+              <div className="testimonial-client-meta">
+                <div className="testimonial-client-signature">
+                  <span className="testimonial-client-name">Revathi Subramanian,</span>
+                  <span className="testimonial-client-location">Mylapore</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/*  Carousel Indicators (Mobile: 8 Slides)  */}
+        <div className="d-flex align-items-center justify-content-center mt-4 pt-3">
+          <div className="carousel-indicators position-static m-0 gap-2">
+            <button type="button" data-bs-target="#testimonialsCarouselMobile" data-bs-slide-to="0" className="active"
+              aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#testimonialsCarouselMobile" data-bs-slide-to="1"
+              aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#testimonialsCarouselMobile" data-bs-slide-to="2"
+              aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#testimonialsCarouselMobile" data-bs-slide-to="3"
+              aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#testimonialsCarouselMobile" data-bs-slide-to="4"
+              aria-label="Slide 5"></button>
+            <button type="button" data-bs-target="#testimonialsCarouselMobile" data-bs-slide-to="5"
+              aria-label="Slide 6"></button>
+            <button type="button" data-bs-target="#testimonialsCarouselMobile" data-bs-slide-to="6"
+              aria-label="Slide 7"></button>
+            <button type="button" data-bs-target="#testimonialsCarouselMobile" data-bs-slide-to="7"
+              aria-label="Slide 8"></button>
+          </div>
+        </div>
+      </div>
 
         {/* Share Experience Callout */}
         <div className="testimonial-share-box mt-5 p-4 rounded-4" data-aos="fade-up">
@@ -1231,9 +1421,7 @@ export default function HomePage() {
         </div>
 
       </div>
-
-    </div>
-  </section>
+    </section>
 
   {/*  ======================================================================
        SECTION 07 — FREQUENTLY ASKED QUESTIONS

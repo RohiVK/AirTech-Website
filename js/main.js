@@ -229,7 +229,8 @@ function initAirTech() {
   // --- 06. Auto-Carousels Engine (Awards, Testimonials) with Guaranteed Auto-Cycle & No-Jump Focus ---
   const carouselConfigs = [
     { id: 'awardsCarousel', interval: 4000 },
-    { id: 'testimonialsCarousel', interval: 4500 }
+    { id: 'testimonialsCarousel', interval: 4500 },
+    { id: 'testimonialsCarouselMobile', interval: 4500 }
   ];
 
   carouselConfigs.forEach(({ id, interval }) => {
@@ -277,6 +278,25 @@ function initAirTech() {
     });
     btn.addEventListener('click', () => {
       btn.blur();
+    });
+  });
+
+  // Testimonial Nav Buttons: Dispatch smoothly to desktop or mobile carousel depending on viewport
+  document.querySelectorAll('.testimonial-nav-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      if (window.innerWidth < 992) {
+        e.preventDefault();
+        e.stopPropagation();
+        const mobEl = document.getElementById('testimonialsCarouselMobile');
+        if (mobEl && typeof bootstrap !== 'undefined' && bootstrap.Carousel) {
+          const carousel = bootstrap.Carousel.getOrCreateInstance(mobEl);
+          if (btn.getAttribute('data-bs-slide') === 'prev') {
+            carousel.prev();
+          } else {
+            carousel.next();
+          }
+        }
+      }
     });
   });
 
