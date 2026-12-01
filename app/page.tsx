@@ -233,8 +233,8 @@ export default function HomePage() {
           {/* Proprietor Portrait Column */}
           <div className="col-lg-5 col-md-5" data-aos="fade-right">
             <div className="proprietor-portrait-frame">
-              <img src="/assets/images/proprietor-portrait.jpg" alt="P.V. Kumar, Founder and Proprietor of AirTech"
-                className="img-fluid" />
+              <img src="/assets/images/proprietor-portrait.jpg?v=2" alt="P.V. Kumar, Founder and Proprietor of AirTech"
+                className="img-fluid" style={{ objectPosition: 'center 52%' }} />
             </div>
           </div>
 
