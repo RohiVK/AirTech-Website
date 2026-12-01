@@ -129,7 +129,7 @@ export default function HomePage() {
 
               <div className="col-sm-4 border-end-sm">
                 <div className="metric-number-display">
-                  <span>XXX</span><span>+</span>
+                  <span data-counter="10000">0</span><span>+</span>
                 </div>
                 <div className="metric-label-text">Units Installed</div>
               </div>
@@ -138,7 +138,7 @@ export default function HomePage() {
                 <div className="metric-number-display">
                   <span data-counter="100">0</span><span>%</span>
                 </div>
-                <div className="metric-label-text">Factory-Trained Team</div>
+                <div className="metric-label-text">Professional Care</div>
               </div>
             </div>
           </div>
@@ -502,39 +502,39 @@ export default function HomePage() {
         </p>
       </div>
 
-      {/*  Residential Scale & Tonnage Metric Strip (Runs on Scroll)  */}
+      {/*  Residential Customer Trust & Comfort Strip (Runs on Scroll)  */}
       <div className="section-metrics-strip" data-aos="fade-up">
         <div className="row g-4 text-center">
           <div className="col-6 col-lg-3 border-end-lg">
             <div className="section-metric-num">
-              <span>XXX</span><span className="accent-sign">+</span>
+              <span data-counter="100">0</span><span className="accent-sign">%</span>
             </div>
-            <div className="section-metric-title">Units Installed in Homes</div>
-            <div className="small text-secondary mt-1">Across Metropolitan Chennai</div>
+            <div className="section-metric-title">Satisfied Customers</div>
+            <div className="small text-secondary mt-1">Honest Sizing &amp; Clean Work</div>
           </div>
 
           <div className="col-6 col-lg-3 border-end-lg">
             <div className="section-metric-num">
-              <span>XXX</span><span className="accent-sign">+</span>
+              <span data-counter="52">0</span><span className="accent-sign">&deg;C</span>
             </div>
-            <div className="section-metric-title">Tons (TR) Managed</div>
-            <div className="small text-secondary mt-1">Residential Cooling Capacity</div>
+            <div className="section-metric-title">Summer Cooling Rated</div>
+            <div className="small text-secondary mt-1">Built for Peak Chennai Heat</div>
           </div>
 
           <div className="col-6 col-lg-3 border-end-lg">
             <div className="section-metric-num">
-              <span>XXX</span><span className="accent-sign">+</span>
+              <span data-counter="100">0</span><span className="accent-sign">%</span>
             </div>
-            <div className="section-metric-title">Luxury Villas Completed</div>
-            <div className="small text-secondary mt-1">ECR, OMR & Poes Garden</div>
+            <div className="section-metric-title">Genuine Hitachi Spares</div>
+            <div className="small text-secondary mt-1">Full Manufacturer Warranty</div>
           </div>
 
           <div className="col-6 col-lg-3">
             <div className="section-metric-num">
-              <span>XXX</span><span className="accent-sign">%</span>
+              <span data-counter="2">0</span><span className="accent-sign ms-1">Hrs</span>
             </div>
-            <div className="section-metric-title">First-Time Right Rate</div>
-            <div className="small text-secondary mt-1">Certified Hitachi Engineering</div>
+            <div className="section-metric-title">Callback Response</div>
+            <div className="small text-secondary mt-1">Prompt Home Service Support</div>
           </div>
         </div>
       </div>
