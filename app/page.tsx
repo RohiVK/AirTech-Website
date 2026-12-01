@@ -542,8 +542,10 @@ export default function HomePage() {
       <div className="row align-items-center g-4 g-lg-5 mb-4">
         <div className="col-lg-6 d-none d-lg-block" data-aos="fade-right">
           <div className="interactive-photo-frame border shadow-sm">
-            <img src="/assets/images/residential-ac.jpg"
-              alt="Modern Chennai Living Room with Silent Inverter Air Conditioning" className="interactive-photo-img" />
+            <img src="/assets/images/residential-ac.jpg?v=2"
+              alt="Modern Chennai Living Room with Silent Hitachi Inverter Air Conditioning"
+              className="interactive-photo-img"
+              style={{ aspectRatio: '4 / 3', objectPosition: 'center center' }} />
           </div>
         </div>
 
