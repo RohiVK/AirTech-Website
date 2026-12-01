@@ -255,20 +255,33 @@
 
         <!-- Hero Content Column -->
         <div class="col-lg-7">
+          <div class="hero-mobile-eyebrow d-inline-flex d-lg-none animate-hero-1 mb-2">
+            Authorized Hitachi Dealer &middot; Chennai
+          </div>
+
           <h1 class="hero-display-title animate-hero-2 mb-3">
-            Comfort. <br>
+            Comfort. <br class="d-none d-lg-inline">
             <span class="text-gradient-teal">Performance.</span> <br>
             Reliability.
           </h1>
 
-          <p class="hero-lead-text animate-hero-3 mb-4 pe-lg-4">
+          <!-- Mobile-Only Hero Visual Showcase -->
+          <div class="hero-mobile-visual d-lg-none animate-hero-image my-3">
+            <div class="hero-img-box">
+              <img src="assets/images/hero-landing.jpg"
+                alt="AirTech Hitachi Inverter Air Conditioning in Modern Living Room" class="img-fluid">
+            </div>
+          </div>
+
+          <p class="hero-lead-text animate-hero-3 mb-3 mb-lg-4 pe-lg-4">
             Delivering dependable air-conditioning solutions for residential and commercial spaces through experience,
             expertise and a commitment to quality.
           </p>
 
-          <div class="d-flex flex-wrap gap-3 animate-hero-4 mb-4">
+          <div class="d-flex flex-wrap gap-3 hero-cta-group animate-hero-4 mb-3 mb-lg-4">
             <a href="#residential" class="btn btn-primary-custom px-4 py-3">
-              <span>Explore Our Services</span>
+              <span class="d-none d-sm-inline">Explore Our Services</span>
+              <span class="d-inline d-sm-none">Explore Services</span>
               <svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
@@ -281,22 +294,22 @@
 
           <!-- Trust Numbers Strip (Runs Immediately at Start) -->
           <div class="hero-metrics-box animate-hero-5">
-            <div class="row g-3 text-center text-sm-start">
-              <div class="col-sm-4 border-end-sm">
+            <div class="row g-2 g-sm-3 text-center text-sm-start">
+              <div class="col-4 border-end-sm">
                 <div class="metric-number-display">
                   <span data-counter="22">0</span><span>+</span>
                 </div>
                 <div class="metric-label-text">Years in Chennai</div>
               </div>
 
-              <div class="col-sm-4 border-end-sm">
+              <div class="col-4 border-end-sm">
                 <div class="metric-number-display">
                   <span data-counter="10000">0</span><span>+</span>
                 </div>
                 <div class="metric-label-text">Units Installed</div>
               </div>
 
-              <div class="col-sm-4">
+              <div class="col-4">
                 <div class="metric-number-display">
                   <span data-counter="100">0</span><span>%</span>
                 </div>
@@ -306,8 +319,8 @@
           </div>
         </div>
 
-        <!-- Hero Visual Showcase -->
-        <div class="col-12 col-lg-5 animate-hero-image">
+        <!-- Hero Visual Showcase (Desktop) -->
+        <div class="col-lg-5 d-none d-lg-block animate-hero-image">
           <div class="hero-img-box">
             <img src="assets/images/hero-landing.jpg"
               alt="AirTech Hitachi Inverter Air Conditioning in Modern Living Room" class="img-fluid">

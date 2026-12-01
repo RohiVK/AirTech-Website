@@ -98,20 +98,33 @@ export default function HomePage() {
 
         {/*  Hero Content Column  */}
         <div className="col-lg-7">
+          <div className="hero-mobile-eyebrow d-inline-flex d-lg-none animate-hero-1 mb-2">
+            Authorized Hitachi Dealer &middot; Chennai
+          </div>
+
           <h1 className="hero-display-title animate-hero-2 mb-3">
-            Comfort. <br />
+            Comfort. <br className="d-none d-lg-inline" />
             <span className="text-gradient-teal">Performance.</span> <br />
             Reliability.
           </h1>
 
-          <p className="hero-lead-text animate-hero-3 mb-4 pe-lg-4">
+          {/*  Mobile-Only Hero Visual Showcase  */}
+          <div className="hero-mobile-visual d-lg-none animate-hero-image my-3">
+            <div className="hero-img-box">
+              <img src="/assets/images/hero-landing.jpg"
+                alt="AirTech Hitachi Inverter Air Conditioning in Modern Living Room" className="img-fluid" />
+            </div>
+          </div>
+
+          <p className="hero-lead-text animate-hero-3 mb-3 mb-lg-4 pe-lg-4">
             Delivering dependable air-conditioning solutions for residential and commercial spaces through experience,
             expertise and a commitment to quality.
           </p>
 
-          <div className="d-flex flex-wrap gap-3 animate-hero-4 mb-4">
+          <div className="d-flex flex-wrap gap-3 hero-cta-group animate-hero-4 mb-3 mb-lg-4">
             <a href="#residential" className="btn btn-primary-custom px-4 py-3">
-              <span>Explore Our Services</span>
+              <span className="d-none d-sm-inline">Explore Our Services</span>
+              <span className="d-inline d-sm-none">Explore Services</span>
               <svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
@@ -124,22 +137,22 @@ export default function HomePage() {
 
           {/*  Trust Numbers Strip (Runs Immediately at Start)  */}
           <div className="hero-metrics-box animate-hero-5">
-            <div className="row g-3 text-center text-sm-start">
-              <div className="col-sm-4 border-end-sm">
+            <div className="row g-2 g-sm-3 text-center text-sm-start">
+              <div className="col-4 border-end-sm">
                 <div className="metric-number-display">
                   <span data-counter="22">0</span><span>+</span>
                 </div>
                 <div className="metric-label-text">Years in Chennai</div>
               </div>
 
-              <div className="col-sm-4 border-end-sm">
+              <div className="col-4 border-end-sm">
                 <div className="metric-number-display">
                   <span data-counter="10000">0</span><span>+</span>
                 </div>
                 <div className="metric-label-text">Units Installed</div>
               </div>
 
-              <div className="col-sm-4">
+              <div className="col-4">
                 <div className="metric-number-display">
                   <span data-counter="100">0</span><span>%</span>
                 </div>
@@ -149,8 +162,8 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/*  Hero Visual Showcase  */}
-        <div className="col-12 col-lg-5 animate-hero-image">
+        {/*  Hero Visual Showcase (Desktop)  */}
+        <div className="col-lg-5 d-none d-lg-block animate-hero-image">
           <div className="hero-img-box">
             <img src="/assets/images/hero-landing.jpg"
               alt="AirTech Hitachi Inverter Air Conditioning in Modern Living Room" className="img-fluid" />

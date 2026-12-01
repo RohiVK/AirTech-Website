@@ -2629,13 +2629,39 @@ body.mobile-nav-open {
 /* --------------------------------------------------------------------------
    15. Mobile Viewport Refinements & Touch Ergonomics
    -------------------------------------------------------------------------- */
+.hero-mobile-eyebrow {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: var(--airtech-turquoise-subtle);
+  color: var(--airtech-deep-teal);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid rgba(27, 173, 180, 0.22);
+}
+
 @media (max-width: 991.98px) {
-  .hero-img-box {
-    border-radius: 18px;
+  .hero-wrapper {
+    padding-top: 22px !important;
+    padding-bottom: 42px !important;
   }
-  .hero-img-box img {
-    height: 360px;
-    object-position: center 20%;
+  .hero-display-title {
+    font-size: clamp(1.85rem, 6vw, 2.55rem) !important;
+    line-height: 1.15 !important;
+    margin-bottom: 0 !important;
+  }
+  .hero-mobile-visual .hero-img-box {
+    border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(38, 50, 56, 0.12);
+  }
+  .hero-mobile-visual .hero-img-box img {
+    height: 245px;
+    object-position: center 14%;
+  }
+  .hero-lead-text {
+    font-size: 0.98rem !important;
+    line-height: 1.56 !important;
   }
 }
 
@@ -2656,41 +2682,49 @@ body.mobile-nav-open {
 
 @media (max-width: 575.98px) {
   .hero-wrapper {
-    padding-top: 24px !important;
-    padding-bottom: 38px !important;
+    padding-top: 16px !important;
+    padding-bottom: 36px !important;
   }
   .hero-display-title {
-    font-size: 2.35rem !important;
-    line-height: 1.15 !important;
+    font-size: 1.76rem !important;
+    line-height: 1.16 !important;
   }
-  .hero-wrapper .d-flex.gap-3.animate-hero-4 {
-    flex-direction: column !important;
-    width: 100% !important;
-    gap: 12px !important;
+  .hero-mobile-visual .hero-img-box img {
+    height: 210px !important;
+    object-position: center 14%;
   }
-  .hero-wrapper .d-flex.gap-3.animate-hero-4 .btn {
+  .hero-lead-text {
+    font-size: 0.94rem !important;
+    line-height: 1.52 !important;
+  }
+  .hero-cta-group {
+    flex-wrap: nowrap !important;
     width: 100% !important;
+    gap: 10px !important;
+  }
+  .hero-cta-group .btn {
+    flex: 1 1 0 !important;
+    padding: 12px 10px !important;
+    font-size: 0.875rem !important;
+    border-radius: 999px !important;
+    white-space: nowrap !important;
     text-align: center !important;
     justify-content: center !important;
-    padding-top: 13px !important;
-    padding-bottom: 13px !important;
   }
   .hero-metrics-box {
-    padding: 18px 16px !important;
+    padding: 14px 8px !important;
+    border-radius: 14px !important;
   }
-  .hero-metrics-box .col-sm-4:not(:last-child) {
-    border-bottom: 1px dashed rgba(27, 173, 180, 0.22);
-    padding-bottom: 14px;
-    margin-bottom: 14px;
+  .hero-metrics-box .col-4:not(:last-child) {
+    border-right: 1px solid var(--airtech-border);
   }
   .metric-number-display {
-    font-size: 1.95rem !important;
+    font-size: 1.35rem !important;
   }
-  .hero-img-box {
-    border-radius: 16px;
-  }
-  .hero-img-box img {
-    height: 280px;
+  .metric-label-text {
+    font-size: 0.72rem !important;
+    line-height: 1.25 !important;
+    margin-top: 4px !important;
   }
   .enquiry-card-wrap {
     padding: 24px 18px !important;
