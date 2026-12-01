@@ -793,7 +793,7 @@ export async function handleEnquiryPost(context: PagesContext): Promise<Response
       return jsonResponse(
         {
           ok: false,
-          error: 'Email service is temporarily unavailable. Please call or WhatsApp us directly.',
+          error: 'Sorry, we are facing a temporary issue with the email service on this page. Please call or WhatsApp us directly.',
         },
         503,
         originCheck.corsOrigin
@@ -803,7 +803,7 @@ export async function handleEnquiryPost(context: PagesContext): Promise<Response
     return jsonResponse(
       {
         ok: false,
-        error: 'Unable to send your request right now. Please call or WhatsApp us directly.',
+        error: 'Sorry, we are facing a temporary issue with the email service on this page. Please call or WhatsApp us directly.',
       },
       502,
       originCheck.corsOrigin
