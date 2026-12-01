@@ -677,7 +677,7 @@ export default function HomePage() {
         <div className="row g-4 text-center">
           <div className="col-md-4 border-end-md">
             <div className="section-metric-num">
-              <span>XXX</span><span className="accent-sign">+</span>
+              <span data-counter="20000">0</span><span className="accent-sign">+</span>
             </div>
             <div className="section-metric-title">Tons (TR) Commissioned</div>
             <div className="small mt-1" style={{"color":"#9cb1bc"}}>Commercial Capacity Delivered</div>
@@ -685,18 +685,18 @@ export default function HomePage() {
 
           <div className="col-md-4 border-end-md">
             <div className="section-metric-num">
-              <span>XXX</span><span className="accent-sign">+</span>
+              <span data-counter="500">0</span><span className="accent-sign">+</span>
             </div>
             <div className="section-metric-title">Commercial Projects Built</div>
-            <div className="small mt-1" style={{"color":"#9cb1bc"}}>IT Towers, Hospitals & Factories</div>
+            <div className="small mt-1" style={{"color":"#9cb1bc"}}>IT Towers, Hospitals &amp; Factories</div>
           </div>
 
           <div className="col-md-4">
             <div className="section-metric-num">
-              <span>XXX</span><span className="accent-sign">+</span>
+              <span data-counter="100">0</span><span className="accent-sign">%</span>
             </div>
-            <div className="section-metric-title">Active Enterprise AMCs</div>
-            <div className="small mt-1" style={{"color":"#9cb1bc"}}>Continuous Service Contracts</div>
+            <div className="section-metric-title">Turnkey Execution</div>
+            <div className="small mt-1" style={{"color":"#9cb1bc"}}>Sizing, Piping &amp; Commissioning</div>
           </div>
         </div>
       </div>
@@ -879,7 +879,7 @@ export default function HomePage() {
             <h3 className="pillar-card-title">Two Decades of Proven Track Record</h3>
             <p className="pillar-card-text">Founded in 2003, AirTech brings over two decades of specialized HVAC
               experience. We have powered Tamil Nadu's climate resilience across demanding summer heatwaves and delivered dependable cooling
-              solutions across more than XXX installations.</p>
+              solutions across 10,000+ installations.</p>
           </div>
         </div>
 
