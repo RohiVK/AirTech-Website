@@ -76,6 +76,14 @@ export const metadata: Metadata = {
     'geo.placename': 'Chennai',
     'geo.position': '13.0480192;80.1778093',
     ICBM: '13.0480192, 80.1778093',
+    ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : {}),
+  },
+  verification: {
+    ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+      ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+      : {}),
   },
 };
 
@@ -91,6 +99,7 @@ export default function RootLayout({
       <head>
         <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
         <link rel="apple-touch-icon" href="/assets/images/favicon.png" />
+        <link rel="manifest" href="/site.webmanifest" />
         <link rel="alternate" type="text/plain" title="LLM Context" href="/llms.txt" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

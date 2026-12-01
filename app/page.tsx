@@ -172,7 +172,7 @@ export default function HomePage() {
         {/*  Visual Showcase Column  */}
         <div className="col-lg-5" data-aos="fade-right">
           <div className="about-photo-wrapper">
-            <img src="/assets/images/about-company.jpg?v=2" alt="AirTech Commercial Hitachi VRF Outdoor Units and Precision Piping Installation"
+            <img src="/assets/images/about-company.jpg?v=3" alt="AirTech Commercial Hitachi VRF Outdoor Units and Precision Piping Installation"
               className="img-fluid" style={{ objectPosition: '28% center' }} />
 
             <div className="about-floating-experience">

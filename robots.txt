@@ -2,14 +2,27 @@
 User-agent: *
 Allow: /
 
-# Major Search & AI Discovery Crawlers
+# Traditional & Privacy Search Engines (Google, Bing, DuckDuckGo, Yahoo, Yandex, Apple)
 User-agent: Googlebot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Bingbot
 Allow: /
 
-User-agent: Bingbot
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI Search & Answer Engine Crawlers (ChatGPT, Gemini, Perplexity, Claude, Apple Intelligence)
+User-agent: Google-Extended
 Allow: /
 
 User-agent: OAI-SearchBot

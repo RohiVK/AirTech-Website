@@ -35,6 +35,8 @@ jobs:
           NEXT_PUBLIC_EMAILJS_TEMPLATE_ID: ${{ secrets.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID }}
           NEXT_PUBLIC_EMAILJS_PUBLIC_KEY: ${{ secrets.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY }}
           NEXT_PUBLIC_RECAPTCHA_SITE_KEY: ${{ secrets.NEXT_PUBLIC_RECAPTCHA_SITE_KEY }}
+          NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION: ${{ secrets.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }}
+          NEXT_PUBLIC_BING_SITE_VERIFICATION: ${{ secrets.NEXT_PUBLIC_BING_SITE_VERIFICATION }}
         run: npm run build
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
@@ -51,3 +53,10 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Checkout for IndexNow Script
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/ping-indexnow.mjs
+      - name: Notify IndexNow (Bing, Yandex, DuckDuckGo, AI Search)
+        continue-on-error: true
+        run: node scripts/ping-indexnow.mjs
