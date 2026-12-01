@@ -98,10 +98,6 @@ export default function HomePage() {
 
         {/*  Hero Content Column  */}
         <div className="col-lg-7">
-          <div className="hero-mobile-eyebrow d-inline-flex d-lg-none animate-hero-1 mb-2">
-            Authorized Hitachi Dealer &middot; Chennai
-          </div>
-
           <h1 className="hero-display-title animate-hero-2 mb-3">
             Comfort. <br className="d-none d-lg-inline" />
             <span className="text-gradient-teal">Performance.</span> <br />

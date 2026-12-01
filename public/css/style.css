@@ -2629,18 +2629,6 @@ body.mobile-nav-open {
 /* --------------------------------------------------------------------------
    15. Mobile Viewport Refinements & Touch Ergonomics
    -------------------------------------------------------------------------- */
-.hero-mobile-eyebrow {
-  padding: 5px 12px;
-  border-radius: 999px;
-  background-color: var(--airtech-turquoise-subtle);
-  color: var(--airtech-deep-teal);
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  border: 1px solid rgba(27, 173, 180, 0.22);
-}
-
 @media (max-width: 991.98px) {
   .hero-wrapper {
     padding-top: 22px !important;
