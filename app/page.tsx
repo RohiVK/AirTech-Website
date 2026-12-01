@@ -1884,7 +1884,14 @@ export default function HomePage() {
 
             <div id="formAlert" className="alert d-none" role="alert"></div>
 
-            <form id="enquiryForm" noValidate>
+            <form
+              id="enquiryForm"
+              data-emailjs-service={process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || ''}
+              data-emailjs-template={process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || ''}
+              data-emailjs-key={process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || ''}
+              data-recaptcha-sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || ''}
+              noValidate
+            >
               <div className="row g-3 mb-3">
                 <div className="col-sm-6">
                   <label htmlFor="fullName" className="form-label small fw-bold">Full Name <span
@@ -1954,10 +1961,10 @@ export default function HomePage() {
                 />
               </div>
 
-              {/* Dynamic Cloudflare Turnstile verification slot */}
-              <div id="turnstileWidgetWrap" className="mb-3 d-none">
-                <div id="turnstileWidget"></div>
-                <div id="turnstileFeedback" className="text-danger small mt-1 d-none"></div>
+              {/* Optional Google reCAPTCHA v2 verification slot (activates when NEXT_PUBLIC_RECAPTCHA_SITE_KEY is set) */}
+              <div id="recaptchaWidgetWrap" className="mb-3 d-none">
+                <div id="recaptchaWidget"></div>
+                <div id="recaptchaFeedback" className="text-danger small mt-1 d-none"></div>
               </div>
 
               <button type="submit" className="btn btn-primary-custom w-100 py-3">

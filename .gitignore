@@ -18,9 +18,6 @@ Thumbs.db
 .env.*
 !.env.example
 *.env
-.dev.vars
-.dev.vars.*
-.wrangler/
 *.local
 *.pem
 *.key

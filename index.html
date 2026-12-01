@@ -2030,7 +2030,7 @@
 
             <div id="formAlert" class="alert d-none" role="alert"></div>
 
-            <form id="enquiryForm" novalidate>
+            <form id="enquiryForm" data-emailjs-service="" data-emailjs-template="" data-emailjs-key="" data-recaptcha-sitekey="" novalidate>
               <div class="row g-3 mb-3">
                 <div class="col-sm-6">
                   <label for="fullName" class="form-label small fw-bold">Full Name <span
@@ -2090,10 +2090,10 @@
                 <input type="text" id="companyWebsite" name="companyWebsite" tabindex="-1" autocomplete="off" value="">
               </div>
 
-              <!-- Dynamic Cloudflare Turnstile verification slot -->
-              <div id="turnstileWidgetWrap" class="mb-3 d-none">
-                <div id="turnstileWidget"></div>
-                <div id="turnstileFeedback" class="text-danger small mt-1 d-none"></div>
+              <!-- Optional Google reCAPTCHA v2 verification slot -->
+              <div id="recaptchaWidgetWrap" class="mb-3 d-none">
+                <div id="recaptchaWidget"></div>
+                <div id="recaptchaFeedback" class="text-danger small mt-1 d-none"></div>
               </div>
 
               <button type="submit" class="btn btn-primary-custom w-100 py-3">

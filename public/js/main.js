@@ -290,13 +290,19 @@ function initAirTech() {
     });
   });
 
-  // --- 07. Interactive Enquiry Form Validation & Secure Server Submission ---
+  // --- 07. Interactive Enquiry Form Validation & EmailJS Submission ---
   const enquiryForm = document.getElementById('enquiryForm');
   const formAlert = document.getElementById('formAlert');
 
   if (enquiryForm && enquiryForm.dataset.enquiryBound !== 'true') {
     enquiryForm.dataset.enquiryBound = 'true';
-    const apiEndpoint = enquiryForm.getAttribute('data-endpoint') || '/api/enquiry';
+
+    const emailJsConfig = {
+      serviceId: (enquiryForm.getAttribute('data-emailjs-service') || '').trim(),
+      templateId: (enquiryForm.getAttribute('data-emailjs-template') || '').trim(),
+      publicKey: (enquiryForm.getAttribute('data-emailjs-key') || '').trim(),
+      recaptchaSiteKey: (enquiryForm.getAttribute('data-recaptcha-sitekey') || '').trim()
+    };
 
     const inputs = {
       name: document.getElementById('fullName'),
@@ -307,86 +313,58 @@ function initAirTech() {
       honeypot: document.getElementById('companyWebsite')
     };
 
-    const turnstileWrap = document.getElementById('turnstileWidgetWrap');
-    const turnstileContainer = document.getElementById('turnstileWidget');
-    const turnstileFeedback = document.getElementById('turnstileFeedback');
+    const recaptchaWrap = document.getElementById('recaptchaWidgetWrap');
+    const recaptchaContainer = document.getElementById('recaptchaWidget');
+    const recaptchaFeedback = document.getElementById('recaptchaFeedback');
 
-    let challengeToken = '';
-    let turnstileSiteKey = '';
-    let turnstileToken = '';
-    let turnstileWidgetId = null;
+    const formLoadedAt = Date.now();
+    let lastSubmittedAt = 0;
+    let recaptchaWidgetId = null;
 
-    const showTurnstileError = (msg) => {
-      if (!turnstileFeedback) return;
+    const showRecaptchaError = (msg) => {
+      if (!recaptchaFeedback) return;
       if (msg) {
-        turnstileFeedback.textContent = msg;
-        turnstileFeedback.classList.remove('d-none');
+        recaptchaFeedback.textContent = msg;
+        recaptchaFeedback.classList.remove('d-none');
       } else {
-        turnstileFeedback.textContent = '';
-        turnstileFeedback.classList.add('d-none');
+        recaptchaFeedback.textContent = '';
+        recaptchaFeedback.classList.add('d-none');
       }
     };
 
-    const mountTurnstile = (siteKey) => {
-      if (!siteKey || !turnstileWrap || !turnstileContainer) return;
-      turnstileWrap.classList.remove('d-none');
+    const mountRecaptcha = (siteKey) => {
+      if (!siteKey || !recaptchaWrap || !recaptchaContainer) return;
+      recaptchaWrap.classList.remove('d-none');
 
       const renderWidget = () => {
-        if (!window.turnstile || turnstileWidgetId !== null) return;
-        turnstileWidgetId = window.turnstile.render(turnstileContainer, {
+        if (!window.grecaptcha || typeof window.grecaptcha.render !== 'function' || recaptchaWidgetId !== null) return;
+        recaptchaWidgetId = window.grecaptcha.render(recaptchaContainer, {
           sitekey: siteKey,
           theme: 'light',
-          callback: (token) => {
-            turnstileToken = token || '';
-            showTurnstileError('');
-          },
-          'expired-callback': () => {
-            turnstileToken = '';
-          },
-          'error-callback': () => {
-            turnstileToken = '';
-          }
+          callback: () => showRecaptchaError(''),
+          'expired-callback': () => showRecaptchaError('Verification expired. Please check the box again.')
         });
       };
 
-      if (window.turnstile) {
+      if (window.grecaptcha && typeof window.grecaptcha.render === 'function') {
         renderWidget();
         return;
       }
 
-      if (!document.querySelector('script[data-turnstile-script="true"]')) {
-        window.onAirTechTurnstileLoad = renderWidget;
+      if (!document.querySelector('script[data-recaptcha-script="true"]')) {
+        window.onAirTechRecaptchaLoad = renderWidget;
         const script = document.createElement('script');
-        script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onAirTechTurnstileLoad';
+        script.src = 'https://www.google.com/recaptcha/api.js?onload=onAirTechRecaptchaLoad&render=explicit';
         script.async = true;
         script.defer = true;
-        script.setAttribute('data-turnstile-script', 'true');
+        script.setAttribute('data-recaptcha-script', 'true');
         document.head.appendChild(script);
       }
     };
 
-    const refreshEnquirySession = async () => {
-      try {
-        const res = await fetch(apiEndpoint, {
-          method: 'GET',
-          cache: 'no-store',
-          credentials: 'same-origin'
-        });
-        if (!res.ok) return;
-        const data = await res.json();
-        if (data && typeof data.challengeToken === 'string') {
-          challengeToken = data.challengeToken;
-        }
-        if (data && typeof data.turnstileSiteKey === 'string' && data.turnstileSiteKey) {
-          turnstileSiteKey = data.turnstileSiteKey;
-          mountTurnstile(turnstileSiteKey);
-        }
-      } catch {
-        // Silent when backend function is inactive (e.g., pure static preview)
-      }
-    };
-
-    refreshEnquirySession();
+    if (emailJsConfig.recaptchaSiteKey) {
+      mountRecaptcha(emailJsConfig.recaptchaSiteKey);
+    }
 
     const clearError = (input) => {
       input?.classList.remove('is-invalid');
@@ -449,7 +427,30 @@ function initAirTech() {
         formAlert.className = 'alert d-none';
       }
 
-      const nameVal = inputs.name.value.trim();
+      if (inputs.honeypot && inputs.honeypot.value.trim().length > 0) {
+        return;
+      }
+
+      const now = Date.now();
+      if (now - formLoadedAt < 1500) {
+        renderFormAlert(
+          'error',
+          'Please wait a moment',
+          'Please review your details and submit again.'
+        );
+        return;
+      }
+
+      if (lastSubmittedAt && now - lastSubmittedAt < 15000) {
+        renderFormAlert(
+          'error',
+          'Please wait before sending again',
+          'Your previous request was just submitted. If urgent, please call or WhatsApp us directly.'
+        );
+        return;
+      }
+
+      const nameVal = inputs.name.value.replace(/[\r\n]/g, ' ').trim();
       if (!nameVal || nameVal.length < 2) {
         setError(inputs.name, 'Please provide your full name.');
         valid = false;
@@ -461,7 +462,7 @@ function initAirTech() {
         valid = false;
       }
 
-      const emailVal = inputs.email.value.trim();
+      const emailVal = inputs.email.value.replace(/[\r\n]/g, '').trim();
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       if (!emailVal || !emailRegex.test(emailVal)) {
         setError(inputs.email, 'Please provide a valid email address.');
@@ -479,9 +480,16 @@ function initAirTech() {
         valid = false;
       }
 
-      if (turnstileSiteKey && !turnstileToken) {
-        showTurnstileError('Please complete the verification check above before submitting.');
-        valid = false;
+      let recaptchaToken = '';
+      if (emailJsConfig.recaptchaSiteKey) {
+        recaptchaToken =
+          window.grecaptcha && recaptchaWidgetId !== null
+            ? window.grecaptcha.getResponse(recaptchaWidgetId)
+            : '';
+        if (!recaptchaToken) {
+          showRecaptchaError('Please complete the verification check above before submitting.');
+          valid = false;
+        }
       }
 
       if (!valid) return;
@@ -495,74 +503,61 @@ function initAirTech() {
         <span>Transmitting Request...</span>
       `;
 
+      const fallbackErrorMessage =
+        'Sorry, we are facing a temporary issue with the email service on this page. Please call or WhatsApp us directly.';
+
+      if (!emailJsConfig.serviceId || !emailJsConfig.templateId || !emailJsConfig.publicKey) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalHTML;
+        renderFormAlert('error', 'Could not send request', fallbackErrorMessage);
+        return;
+      }
+
       try {
-        const response = await fetch(apiEndpoint, {
+        const templateParams = {
+          from_name: nameVal,
+          full_name: nameVal,
+          phone_number: inputs.phone.value.trim(),
+          reply_to: emailVal,
+          from_email: emailVal,
+          service_required: inputs.service.value,
+          message: msgVal
+        };
+
+        if (recaptchaToken) {
+          templateParams['g-recaptcha-response'] = recaptchaToken;
+        }
+
+        const response = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          credentials: 'same-origin',
           body: JSON.stringify({
-            fullName: nameVal,
-            phoneNumber: inputs.phone.value.trim(),
-            emailAddress: emailVal,
-            serviceRequired: inputs.service.value,
-            enquiryMessage: msgVal,
-            companyWebsite: inputs.honeypot ? inputs.honeypot.value : '',
-            challengeToken: challengeToken,
-            turnstileToken: turnstileToken
+            service_id: emailJsConfig.serviceId,
+            template_id: emailJsConfig.templateId,
+            user_id: emailJsConfig.publicKey,
+            template_params: templateParams
           })
         });
 
-        let payload = null;
-        try {
-          payload = await response.json();
-        } catch {
-          payload = null;
-        }
-
-        if (response.ok && payload && payload.ok) {
+        if (response.ok) {
+          lastSubmittedAt = Date.now();
           renderFormAlert(
             'success',
             'Thanks for contacting AirTech!',
-            payload.message || 'Your consultation request has been sent to our engineering desk.'
+            'Your consultation request has been sent to our engineering desk.'
           );
           enquiryForm.reset();
         } else {
-          if (payload && payload.fieldErrors) {
-            const fieldMap = {
-              fullName: inputs.name,
-              phoneNumber: inputs.phone,
-              emailAddress: inputs.email,
-              serviceRequired: inputs.service,
-              enquiryMessage: inputs.message
-            };
-            Object.entries(payload.fieldErrors).forEach(([key, msg]) => {
-              if (fieldMap[key] && typeof msg === 'string') {
-                setError(fieldMap[key], msg);
-              }
-            });
-          }
-
-          const errMessage =
-            response.status === 404
-              ? 'Sorry, we are facing a temporary issue with the email service on this page. Please call or WhatsApp us directly.'
-              : (payload && payload.error) || 'Sorry, we are facing a temporary issue with the email service on this page. Please call or WhatsApp us directly.';
-
-          renderFormAlert('error', 'Could not send request', errMessage);
+          renderFormAlert('error', 'Could not send request', fallbackErrorMessage);
         }
       } catch {
-        renderFormAlert(
-          'error',
-          'Network connection error',
-          'Unable to reach our server right now. Please check your internet connection or contact us directly.'
-        );
+        renderFormAlert('error', 'Could not send request', fallbackErrorMessage);
       } finally {
         submitBtn.disabled = false;
         submitBtn.innerHTML = originalHTML;
-        if (window.turnstile && turnstileWidgetId !== null) {
-          window.turnstile.reset(turnstileWidgetId);
-          turnstileToken = '';
+        if (window.grecaptcha && recaptchaWidgetId !== null) {
+          window.grecaptcha.reset(recaptchaWidgetId);
         }
-        refreshEnquirySession();
       }
     });
   }
