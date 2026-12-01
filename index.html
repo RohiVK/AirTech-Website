@@ -2073,13 +2073,25 @@
                 </div>
               </div>
 
-              <div class="mb-4">
+              <div class="mb-3">
                 <label for="enquiryMessage" class="form-label small fw-bold">Message / Project Requirements <span
                     class="text-danger">*</span></label>
-                <textarea class="form-control" id="enquiryMessage" rows="4"
+                <textarea class="form-control" id="enquiryMessage" name="enquiryMessage" rows="4"
                   placeholder="Please mention the floor area, number of rooms/tonnage requirement, or specific service needed..."
                   required></textarea>
                 <div class="invalid-feedback"></div>
+              </div>
+
+              <!-- Anti-bot honeypot field (invisible to human visitors) -->
+              <div aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;">
+                <label for="companyWebsite">Company Website</label>
+                <input type="text" id="companyWebsite" name="companyWebsite" tabindex="-1" autocomplete="off" value="">
+              </div>
+
+              <!-- Dynamic Cloudflare Turnstile verification slot -->
+              <div id="turnstileWidgetWrap" class="mb-3 d-none">
+                <div id="turnstileWidget"></div>
+                <div id="turnstileFeedback" class="text-danger small mt-1 d-none"></div>
               </div>
 
               <button type="submit" class="btn btn-primary-custom w-100 py-3">

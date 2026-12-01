@@ -318,18 +318,103 @@ function initAirTech() {
     });
   });
 
-  // --- 07. Interactive Enquiry Form Validation ---
+  // --- 07. Interactive Enquiry Form Validation & Secure Server Submission ---
   const enquiryForm = document.getElementById('enquiryForm');
   const formAlert = document.getElementById('formAlert');
 
-  if (enquiryForm) {
+  if (enquiryForm && enquiryForm.dataset.enquiryBound !== 'true') {
+    enquiryForm.dataset.enquiryBound = 'true';
+    const apiEndpoint = enquiryForm.getAttribute('data-endpoint') || '/api/enquiry';
+
     const inputs = {
       name: document.getElementById('fullName'),
       phone: document.getElementById('phoneNumber'),
       email: document.getElementById('emailAddress'),
       service: document.getElementById('serviceRequired'),
-      message: document.getElementById('enquiryMessage')
+      message: document.getElementById('enquiryMessage'),
+      honeypot: document.getElementById('companyWebsite')
     };
+
+    const turnstileWrap = document.getElementById('turnstileWidgetWrap');
+    const turnstileContainer = document.getElementById('turnstileWidget');
+    const turnstileFeedback = document.getElementById('turnstileFeedback');
+
+    let challengeToken = '';
+    let turnstileSiteKey = '';
+    let turnstileToken = '';
+    let turnstileWidgetId = null;
+
+    const showTurnstileError = (msg) => {
+      if (!turnstileFeedback) return;
+      if (msg) {
+        turnstileFeedback.textContent = msg;
+        turnstileFeedback.classList.remove('d-none');
+      } else {
+        turnstileFeedback.textContent = '';
+        turnstileFeedback.classList.add('d-none');
+      }
+    };
+
+    const mountTurnstile = (siteKey) => {
+      if (!siteKey || !turnstileWrap || !turnstileContainer) return;
+      turnstileWrap.classList.remove('d-none');
+
+      const renderWidget = () => {
+        if (!window.turnstile || turnstileWidgetId !== null) return;
+        turnstileWidgetId = window.turnstile.render(turnstileContainer, {
+          sitekey: siteKey,
+          theme: 'light',
+          callback: (token) => {
+            turnstileToken = token || '';
+            showTurnstileError('');
+          },
+          'expired-callback': () => {
+            turnstileToken = '';
+          },
+          'error-callback': () => {
+            turnstileToken = '';
+          }
+        });
+      };
+
+      if (window.turnstile) {
+        renderWidget();
+        return;
+      }
+
+      if (!document.querySelector('script[data-turnstile-script="true"]')) {
+        window.onAirTechTurnstileLoad = renderWidget;
+        const script = document.createElement('script');
+        script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=onAirTechTurnstileLoad';
+        script.async = true;
+        script.defer = true;
+        script.setAttribute('data-turnstile-script', 'true');
+        document.head.appendChild(script);
+      }
+    };
+
+    const refreshEnquirySession = async () => {
+      try {
+        const res = await fetch(apiEndpoint, {
+          method: 'GET',
+          cache: 'no-store',
+          credentials: 'same-origin'
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data && typeof data.challengeToken === 'string') {
+          challengeToken = data.challengeToken;
+        }
+        if (data && typeof data.turnstileSiteKey === 'string' && data.turnstileSiteKey) {
+          turnstileSiteKey = data.turnstileSiteKey;
+          mountTurnstile(turnstileSiteKey);
+        }
+      } catch {
+        // Silent when backend function is inactive (e.g., pure static preview)
+      }
+    };
+
+    refreshEnquirySession();
 
     const clearError = (input) => {
       input?.classList.remove('is-invalid');
@@ -347,15 +432,50 @@ function initAirTech() {
       }
     };
 
+    const renderFormAlert = (type, title, detail) => {
+      if (!formAlert) return;
+      const isSuccess = type === 'success';
+      formAlert.className = isSuccess
+        ? 'alert alert-success d-block mb-3 p-3 shadow-sm border-success border-opacity-25'
+        : 'alert alert-danger d-block mb-3 p-3 shadow-sm border-danger border-opacity-25';
+
+      formAlert.innerHTML = `
+        <div class="d-flex align-items-start gap-2">
+          <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="${isSuccess ? 'text-success' : 'text-danger'} flex-shrink-0 mt-1">
+            ${
+              isSuccess
+                ? '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />'
+                : '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 9v2m0 4h.01M10.29 3.86l-7.5 13A2 2 0 004.5 20h15a2 2 0 001.71-3.14l-7.5-13a2 2 0 00-3.42 0z" />'
+            }
+          </svg>
+          <div>
+            <div class="fw-bold ${isSuccess ? 'text-success' : 'text-danger'} fs-6" data-alert-title="true"></div>
+            <div class="small mt-1 text-dark" data-alert-detail="true"></div>
+            <div class="small mt-2 pt-2 border-top ${isSuccess ? 'border-success' : 'border-danger'} border-opacity-25">
+              For an earlier response, please contact <a href="tel:+919841806967" class="fw-bold text-dark text-decoration-underline">+91 98418 06967</a> / <a href="tel:+919841253976" class="fw-bold text-dark text-decoration-underline">+91 98412 53976</a> or message us on <a href="https://wa.me/919841806967" target="_blank" rel="noopener" class="fw-bold text-success text-decoration-underline">WhatsApp</a>.
+            </div>
+          </div>
+        </div>
+      `;
+      const titleEl = formAlert.querySelector('[data-alert-title="true"]');
+      const detailEl = formAlert.querySelector('[data-alert-detail="true"]');
+      if (titleEl) titleEl.textContent = title;
+      if (detailEl) detailEl.textContent = detail;
+    };
+
     Object.values(inputs).forEach(input => {
       if (!input) return;
       input.addEventListener('input', () => clearError(input));
       input.addEventListener('change', () => clearError(input));
     });
 
-    enquiryForm.addEventListener('submit', (e) => {
+    enquiryForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       let valid = true;
+
+      if (formAlert) {
+        formAlert.className = 'alert d-none';
+      }
 
       const nameVal = inputs.name.value.trim();
       if (!nameVal || nameVal.length < 2) {
@@ -387,6 +507,11 @@ function initAirTech() {
         valid = false;
       }
 
+      if (turnstileSiteKey && !turnstileToken) {
+        showTurnstileError('Please complete the verification check above before submitting.');
+        valid = false;
+      }
+
       if (!valid) return;
 
       const submitBtn = enquiryForm.querySelector('button[type="submit"]');
@@ -398,30 +523,75 @@ function initAirTech() {
         <span>Transmitting Request...</span>
       `;
 
-      setTimeout(() => {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = originalHTML;
+      try {
+        const response = await fetch(apiEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'same-origin',
+          body: JSON.stringify({
+            fullName: nameVal,
+            phoneNumber: inputs.phone.value.trim(),
+            emailAddress: emailVal,
+            serviceRequired: inputs.service.value,
+            enquiryMessage: msgVal,
+            companyWebsite: inputs.honeypot ? inputs.honeypot.value : '',
+            challengeToken: challengeToken,
+            turnstileToken: turnstileToken
+          })
+        });
 
-        if (formAlert) {
-          formAlert.className = 'alert alert-success d-block mb-3 p-3 shadow-sm border-success border-opacity-25';
-          formAlert.innerHTML = `
-            <div class="d-flex align-items-start gap-2">
-              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="text-success flex-shrink-0 mt-1">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-              <div>
-                <div class="fw-bold text-success fs-6">Thanks for contacting AirTech!</div>
-                <div class="small mt-1 text-dark">Your consultation request has been received.</div>
-                <div class="small mt-2 pt-2 border-top border-success border-opacity-25">
-                  For an earlier response, please contact <a href="tel:+919841806967" class="fw-bold text-dark text-decoration-underline">+91 98418 06967</a> / <a href="tel:+919841253976" class="fw-bold text-dark text-decoration-underline">+91 98412 53976</a> or message us on <a href="https://wa.me/919841806967" target="_blank" rel="noopener" class="fw-bold text-success text-decoration-underline">WhatsApp</a>.
-                </div>
-              </div>
-            </div>
-          `;
+        let payload = null;
+        try {
+          payload = await response.json();
+        } catch {
+          payload = null;
         }
 
-        enquiryForm.reset();
-      }, 700);
+        if (response.ok && payload && payload.ok) {
+          renderFormAlert(
+            'success',
+            'Thanks for contacting AirTech!',
+            payload.message || 'Your consultation request has been sent to our engineering desk.'
+          );
+          enquiryForm.reset();
+        } else {
+          if (payload && payload.fieldErrors) {
+            const fieldMap = {
+              fullName: inputs.name,
+              phoneNumber: inputs.phone,
+              emailAddress: inputs.email,
+              serviceRequired: inputs.service,
+              enquiryMessage: inputs.message
+            };
+            Object.entries(payload.fieldErrors).forEach(([key, msg]) => {
+              if (fieldMap[key] && typeof msg === 'string') {
+                setError(fieldMap[key], msg);
+              }
+            });
+          }
+
+          const errMessage =
+            response.status === 404
+              ? 'Email server endpoint is not active in static preview mode. Please call or WhatsApp us directly.'
+              : (payload && payload.error) || 'Unable to send your request right now. Please call or WhatsApp us directly.';
+
+          renderFormAlert('error', 'Could not send request', errMessage);
+        }
+      } catch {
+        renderFormAlert(
+          'error',
+          'Network connection error',
+          'Unable to reach our server right now. Please check your internet connection or contact us directly.'
+        );
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalHTML;
+        if (window.turnstile && turnstileWidgetId !== null) {
+          window.turnstile.reset(turnstileWidgetId);
+          turnstileToken = '';
+        }
+        refreshEnquirySession();
+      }
     });
   }
 

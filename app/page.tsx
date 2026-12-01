@@ -1927,13 +1927,35 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="mb-4">
+              <div className="mb-3">
                 <label htmlFor="enquiryMessage" className="form-label small fw-bold">Message / Project Requirements <span
                     className="text-danger">*</span></label>
-                <textarea className="form-control" id="enquiryMessage" rows={4}
+                <textarea className="form-control" id="enquiryMessage" name="enquiryMessage" rows={4}
                   placeholder="Please mention the floor area, number of rooms/tonnage requirement, or specific service needed..."
                   required></textarea>
                 <div className="invalid-feedback"></div>
+              </div>
+
+              {/* Anti-bot honeypot field (invisible to human visitors) */}
+              <div
+                aria-hidden="true"
+                style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden' }}
+              >
+                <label htmlFor="companyWebsite">Company Website</label>
+                <input
+                  type="text"
+                  id="companyWebsite"
+                  name="companyWebsite"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  defaultValue=""
+                />
+              </div>
+
+              {/* Dynamic Cloudflare Turnstile verification slot */}
+              <div id="turnstileWidgetWrap" className="mb-3 d-none">
+                <div id="turnstileWidget"></div>
+                <div id="turnstileFeedback" className="text-danger small mt-1 d-none"></div>
               </div>
 
               <button type="submit" className="btn btn-primary-custom w-100 py-3">
