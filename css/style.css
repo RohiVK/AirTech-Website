@@ -2629,6 +2629,16 @@ body.mobile-nav-open {
 /* --------------------------------------------------------------------------
    15. Mobile Viewport Refinements & Touch Ergonomics
    -------------------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .hero-img-box {
+    border-radius: 18px;
+  }
+  .hero-img-box img {
+    height: 360px;
+    object-position: center 20%;
+  }
+}
+
 @media (max-width: 767.98px) {
   .section-padding {
     padding-top: 54px !important;
@@ -2675,6 +2685,12 @@ body.mobile-nav-open {
   }
   .metric-number-display {
     font-size: 1.95rem !important;
+  }
+  .hero-img-box {
+    border-radius: 16px;
+  }
+  .hero-img-box img {
+    height: 280px;
   }
   .enquiry-card-wrap {
     padding: 24px 18px !important;

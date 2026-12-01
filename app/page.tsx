@@ -94,7 +94,7 @@ export default function HomePage() {
        ======================================================================  */}
   <section className="hero-wrapper" id="hero">
     <div className="container-xl">
-      <div className="row align-items-center g-5">
+      <div className="row align-items-center g-4 g-lg-5">
 
         {/*  Hero Content Column  */}
         <div className="col-lg-7">
@@ -149,8 +149,8 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/*  Hero Visual Showcase (Hidden on Mobile view alone, no hover/title)  */}
-        <div className="col-lg-5 d-none d-lg-block animate-hero-image">
+        {/*  Hero Visual Showcase  */}
+        <div className="col-12 col-lg-5 animate-hero-image">
           <div className="hero-img-box">
             <img src="/assets/images/hero-landing.jpg"
               alt="AirTech Hitachi Inverter Air Conditioning in Modern Living Room" className="img-fluid" />
@@ -167,7 +167,7 @@ export default function HomePage() {
        ======================================================================  */}
   <section className="section-padding bg-light" id="about">
     <div className="container-xl">
-      <div className="row align-items-center g-5">
+      <div className="row align-items-center g-4 g-lg-5">
 
         {/*  Visual Showcase Column  */}
         <div className="col-lg-5" data-aos="fade-right">
