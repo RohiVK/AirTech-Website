@@ -685,10 +685,10 @@ export default function HomePage() {
 
           <div className="col-md-4">
             <div className="section-metric-num">
-              <span data-counter="100">0</span><span className="accent-sign">%</span>
+              <span data-counter="99">0</span><span className="accent-sign">%</span>
             </div>
-            <div className="section-metric-title">Turnkey Execution</div>
-            <div className="small mt-1" style={{"color":"#9cb1bc"}}>Sizing, Piping &amp; Commissioning</div>
+            <div className="section-metric-title">On-Time Handover</div>
+            <div className="small mt-1" style={{"color":"#9cb1bc"}}>Delivered to Project Schedule</div>
           </div>
         </div>
       </div>
