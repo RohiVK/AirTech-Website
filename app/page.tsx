@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import { getFaqPageJsonLd } from '@/lib/seo';
 
 export default function HomePage() {
   const toggleSplitAc = (element: HTMLElement) => {
@@ -82,6 +83,10 @@ export default function HomePage() {
 
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(getFaqPageJsonLd()) }}
+      />
       
 
   {/*  ======================================================================

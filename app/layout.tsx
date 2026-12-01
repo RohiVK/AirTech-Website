@@ -4,24 +4,56 @@ import Script from 'next/script';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ClientInit from '@/components/ClientInit';
+import { SITE_URL, getLocalBusinessGraphJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'AirTech | Authorized Hitachi Air Conditioning Sales & Service in Chennai',
-  description: 'AirTech is Chennai’s leading authorized Hitachi air-conditioning sales, installation, and AMC engineering firm with 22+ years of technical excellence across residential, luxury villa, and commercial VRF HVAC systems.',
-  keywords: 'AirTech Chennai, Hitachi AC Dealer Chennai, Hitachi VRF System, AC Installation Chennai, Air Conditioner AMC Chennai, Split AC Chennai, Ductable AC',
-  authors: [{ name: 'AirTech Hitachi' }],
-  metadataBase: new URL('https://rohivk.github.io/AirTech-Website/'),
+  title: {
+    default: 'AirTech | Authorized Hitachi Air Conditioning Dealer & Service in Chennai',
+    template: '%s | AirTech Hitachi Chennai',
+  },
+  description:
+    'AirTech is an Exclusive Authorized Hitachi Air Conditioning Dealer in Chennai (since 2004, founded 2003). Residential inverter split ACs, commercial Set-Free VRF systems, precision installation, and genuine AMC service across Tamil Nadu.',
+  keywords: [
+    'AirTech Chennai',
+    'AirTech Hitachi',
+    'Hitachi AC Dealer Chennai',
+    'Authorized Hitachi AC Sales Chennai',
+    'Hitachi VRF System Chennai',
+    'AC Installation Chennai',
+    'Air Conditioner AMC Chennai',
+    'Hitachi Split AC Valasaravakkam',
+    'Commercial HVAC Chennai',
+  ],
+  authors: [{ name: 'AirTech Hitachi', url: SITE_URL }],
+  creator: 'AirTech',
+  publisher: 'AirTech',
+  metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: '/',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
   openGraph: {
-    title: 'AirTech | Authorized Hitachi AC Sales & Engineering Chennai',
-    description: 'Chennai’s premier Hitachi air conditioning engineering partner. 22+ years of climate engineering excellence for residential and commercial spaces.',
-    url: 'https://rohivk.github.io/AirTech-Website/',
-    siteName: 'AirTech Chennai',
+    title: 'AirTech | Authorized Hitachi AC Sales & HVAC Solutions Chennai',
+    description:
+      'Authorized Hitachi Air Conditioning Dealer in Chennai since 2004. 10,000+ units installed, 20,000+ TR commercial cooling, and genuine Hitachi service across Tamil Nadu.',
+    url: `${SITE_URL}/`,
+    siteName: 'AirTech Hitachi Chennai',
     images: [
       {
-        url: '/assets/images/hero-hvac.jpg',
+        url: '/assets/images/hero-landing.jpg',
         width: 1200,
         height: 630,
-        alt: 'AirTech Air Conditioning Engineering in Chennai',
+        alt: 'AirTech Authorized Hitachi Air Conditioning in Chennai',
       },
     ],
     locale: 'en_IN',
@@ -29,14 +61,21 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AirTech | Authorized Hitachi AC Sales & Engineering Chennai',
-    description: 'Delivering dependable Hitachi air-conditioning solutions across Chennai for 22+ years.',
-    images: ['/assets/images/hero-hvac.jpg'],
+    title: 'AirTech | Authorized Hitachi AC Dealer Chennai',
+    description:
+      'Trusted residential & commercial Hitachi air-conditioning sales, installation, and maintenance across Chennai since 2003.',
+    images: ['/assets/images/hero-landing.jpg'],
   },
   icons: {
     icon: '/assets/images/favicon.png',
     shortcut: '/assets/images/favicon.png',
     apple: '/assets/images/favicon.png',
+  },
+  other: {
+    'geo.region': 'IN-TN',
+    'geo.placename': 'Chennai',
+    'geo.position': '13.0480192;80.1778093',
+    ICBM: '13.0480192, 80.1778093',
   },
 };
 
@@ -45,11 +84,14 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const localBusinessSchema = getLocalBusinessGraphJsonLd();
+
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
         <link rel="apple-touch-icon" href="/assets/images/favicon.png" />
+        <link rel="alternate" type="text/plain" title="LLM Context" href="/llms.txt" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
@@ -59,6 +101,10 @@ export default function RootLayout({
         <link rel="stylesheet" href="/css/bootstrap.min.css" />
         <link rel="stylesheet" href="/css/aos.css" />
         <link rel="stylesheet" href="/css/style.css?v=29" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+        />
       </head>
       <body suppressHydrationWarning>
         {/* Preloader */}
