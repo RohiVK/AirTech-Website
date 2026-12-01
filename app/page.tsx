@@ -505,7 +505,7 @@ export default function HomePage() {
       {/*  Residential Customer Trust & Comfort Strip (Runs on Scroll)  */}
       <div className="section-metrics-strip" data-aos="fade-up">
         <div className="row g-4 text-center">
-          <div className="col-6 col-lg-3 border-end-lg">
+          <div className="col-md-4 border-end-md">
             <div className="section-metric-num">
               <span data-counter="100">0</span><span className="accent-sign">%</span>
             </div>
@@ -513,28 +513,20 @@ export default function HomePage() {
             <div className="small text-secondary mt-1">Honest Sizing &amp; Clean Work</div>
           </div>
 
-          <div className="col-6 col-lg-3 border-end-lg">
+          <div className="col-md-4 border-end-md">
             <div className="section-metric-num">
-              <span data-counter="52">0</span><span className="accent-sign">&deg;C</span>
+              <span data-counter="45">0</span><span className="accent-sign">&deg;C</span>
             </div>
             <div className="section-metric-title">Summer Cooling Rated</div>
             <div className="small text-secondary mt-1">Built for Peak Chennai Heat</div>
           </div>
 
-          <div className="col-6 col-lg-3 border-end-lg">
+          <div className="col-md-4">
             <div className="section-metric-num">
               <span data-counter="100">0</span><span className="accent-sign">%</span>
             </div>
             <div className="section-metric-title">Genuine Hitachi Spares</div>
             <div className="small text-secondary mt-1">Full Manufacturer Warranty</div>
-          </div>
-
-          <div className="col-6 col-lg-3">
-            <div className="section-metric-num">
-              <span data-counter="2">0</span><span className="accent-sign ms-1">Hrs</span>
-            </div>
-            <div className="section-metric-title">Callback Response</div>
-            <div className="small text-secondary mt-1">Prompt Home Service Support</div>
           </div>
         </div>
       </div>
